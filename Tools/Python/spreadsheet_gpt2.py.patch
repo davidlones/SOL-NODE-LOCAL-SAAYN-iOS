@@ -1,0 +1,43 @@
+--- a/saayn_openai/spreadsheet_gpt2.py
++++ b/saayn_openai/spreadsheet_gpt2.py
+@@ -149,7 +149,7 @@
+                     raise ValueError(f"token not found in SAAYN vocabulary: {piece!r}") from exc
+         return token_ids
+
+-    def forward(self, token_ids: np.ndarray, *, kv=None, training_features=False) -> np.ndarray:
++    def forward(self, token_ids: np.ndarray, *, kv=None, training_features=False, output_ids=None) -> np.ndarray:
+         """Optional per-request list caches keys and values for incremental decoding."""
+         offset = kv[0][0].shape[0] if kv else 0
+         if kv and len(kv) != len(self.blocks):
+@@ -194,8 +194,30 @@
+
+         last = x[-1:, :]
+         pred_embedding = _layer_norm(last, self.model_ln_f_g, self.model_ln_f_b)
+-        return (self.model_wte @ pred_embedding.T)[:, 0]
++        table = self.model_wte if output_ids is None else self.model_wte[output_ids]
++        return (table @ pred_embedding.T)[:, 0]
++
++    def decode_function(self, prompt_ids, labels, max_tokens=64):
++        """Decode a complete tool plan using this checkpoint and a fresh KV cache."""
++        allowed = np.asarray(labels, dtype=np.int64)
++        ids = np.asarray(prompt_ids, dtype=np.int64)
++        if (allowed.ndim != 1 or 50256 not in allowed or len(set(labels)) != len(labels)
++                or ids.ndim != 1 or not 0 < len(ids) <= 336 or not 1 <= max_tokens <= 64
++                or any(x.min() < 0 or x.max() >= len(self.model_wte) for x in (allowed, ids))):
++            raise ValueError("Invalid function decoder input")
++        kv, result = [], []
++        for _ in range(max_tokens):
++            scores = self.forward(ids, kv=kv, output_ids=allowed)
++            if not np.isfinite(scores).all():
++                raise ValueError("Invalid function logits")
++            token = int(allowed[scores.argmax()])
++            if token == 50256:
++                return tuple(result)
++            result.append(token)
++            ids = np.array([token], dtype=np.int64)
++        return ()  # Never execute a partial plan
+
++
+     def load(self) -> None:
+         if self._loaded:
+             return

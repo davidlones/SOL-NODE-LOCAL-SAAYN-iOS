@@ -1,0 +1,24 @@
+--- a/sol_generate.py
++++ b/sol_generate.py
+@@ -59,7 +59,7 @@
+
+ def stream(engine, prompt, cancel, limit=OUTPUT):
+     """Yield cumulative text, token count, and stop reason. No conversation reuse."""
+-    if not 1 <= limit <= OUTPUT:
++    if not 1 <= limit <= 176 or len(prompt.ids) + limit > 512:
+         raise ValueError('Invalid output budget')
+     kv, generated, text = [], [], ''
+     ids = np.asarray(prompt.ids, dtype=np.int64)
+@@ -124,3 +124,12 @@
+         history.insert(0,turn)
+     text = prefix+''.join(history)+current
+     return Prompt(text,encode(engine,text),cut)
++
++
++def function_call(engine, question, labels):
++    """Read-only routing pass. Never pass output to a shell or use it to enable cache."""
++    ids = encode(engine, 'User: '+normalize(question)+' Function:')
++    if len(ids)>336:
++        return ''
++    result = engine.decode_function(ids,labels)
++    return ''.join(engine.id_to_token[i] for i in result).strip()
