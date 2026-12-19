@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "actions": {
+    "A": "show battery instructions",
+    "B": "read live charge",
+    "C": "read charge and explain Node",
+    "D": "explain imports and privacy",
+    "E": "explain search modes",
+    "F": "explain saved chats",
+    "G": "explain history then imports",
+    "H": "explain search then battery display",
+    "I": "reply without tools",
+    "J": "ask for clarification",
+    "K": "decline unsupported operation",
+    "L": "read storage",
+    "M": "give search and import instructions"
+  },
+  "ids": {
+    "A": 317,
+    "B": 347,
+    "C": 327,
+    "D": 360,
+    "E": 412,
+    "F": 376,
+    "G": 402,
+    "H": 367,
+    "I": 314,
+    "J": 449,
+    "K": 509,
+    "L": 406,
+    "M": 337
+  }
+}

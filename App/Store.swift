@@ -3,23 +3,27 @@ import SwiftUI
 import UIKit
 import UniformTypeIdentifiers
 
-enum Mode: String, CaseIterable, Identifiable {
-  case tuned = "Sol v6.1"
-  case base = "Original"
-  case draft = "Draft"
-  var id: Self { self }
-}
-struct Saved: Codable, Identifiable {
-  var id = UUID()
-  var date = Date()
-  let mode: String
-  let turns: [Turn]
-}
-
-@MainActor final class Store: ObservableObject {
+@MainActor final class Store: ObservableObject, Provider {
+  let coordinator = Coordinator()
+  let services = Services()
+  var networkTime: Date?
+  var canSave = false
+  @Published var cloudRecord: JobRecord?
+  func record(_ entry: JobRecord) throws {
+    try write(entry, "last-cloud-v1.json")
+    cloudRecord = entry
+  }
   @Published var tab = 0
   @Published var mode = Mode.tuned
-  @Published var turns = [Turn]()
+  @Published var turns = [Turn]() {
+    didSet {
+      guard canSave else { return }
+      do {
+        try write(
+          Active(version: 1, session: Saved(mode: mode.rawValue, turns: turns)), "active-v62.json")
+      } catch { problem = error.localizedDescription }
+    }
+  }
   @Published var message = ""
   @Published var partial = ""
   @Published var pending = ""
@@ -52,7 +56,10 @@ struct Saved: Codable, Identifiable {
         ? "Offline"
         : path.usesInterfaceType(.wifi)
           ? "Wi-Fi" : path.usesInterfaceType(.cellular) ? "Cellular" : "Connected"
-      Task { @MainActor in self?.network = type }
+      Task { @MainActor in
+        self?.network = type
+        self?.networkTime = Date()
+      }
     }
     monitor.start(queue: DispatchQueue(label: "sol.network.status"))
   }
@@ -64,10 +71,26 @@ struct Saved: Codable, Identifiable {
       var flags = URLResourceValues()
       flags.isExcludedFromBackup = true
       try dir.setResourceValues(flags)
+      if var entry: JobRecord = try read("last-cloud-v1.json") {
+        entry.reconcile()
+        try record(entry)
+      }
+      history = try read("history.json") ?? []
+      if let active: Active = try read("active-v62.json") {
+        guard active.version == 1 else { throw SolError("Unsupported session version") }
+        mode = Mode(rawValue: active.session.mode) ?? .tuned
+        turns = active.session.turns
+      }
+      canSave = true
       guard let resources = Bundle.main.resourceURL else { throw SolError("Bundle unavailable") }
+      guard
+        FileManager.default.fileExists(atPath: resources.appendingPathComponent("model.bin").path)
+      else {
+        status = "Device tools only · /capabilities"
+        return
+      }
       let e = try await Task.detached { try Engine(folder: resources) }.value
       engine = e
-      history = try read("history.json") ?? []
       let saved: [Note]? = try read("notes.json")
       bundled = try bundledNotes(in: resources) + Guide.sections
       let extras = (saved ?? []).filter { !bundled.contains($0) }
@@ -130,21 +153,25 @@ struct Saved: Codable, Identifiable {
         }
         var chained = false
         if case .generate(let input, _) = try await e.plan(
-          Call("How can I import notes and save chats?"), history: [], pinned: nil, draft: false, automatic: true)
+          Call("How can I import notes and save chats?"), history: [], pinned: nil, draft: false,
+          automatic: true)
         {
-          chained = input.decodedCall == "/readme(section=imports) /readme(section=history)"
-            && input.citations?.contains("Importing") == true && input.citations?.contains("Saving") == true
+          chained =
+            input.decodedCall == "/readme(section=imports) /readme(section=history)"
+            && input.citations?.contains("Importing") == true
+            && input.citations?.contains("Saving") == true
         }
         // Record counts and checks only. Never export prompts or note content.
         try write(
           [
-            "twoCalls": chained ? 1 : 0, "readmeOverview": overview ? 1 : 0, "multiSentence": multiSentence ? 1 : 0,
+            "twoCalls": chained ? 1 : 0, "readmeOverview": overview ? 1 : 0,
+            "multiSentence": multiSentence ? 1 : 0,
             "generatedImport": importAnswer ? 1 : 0, "directCall": routed ? 1 : 0,
             "fullGuide": full ? 1 : 0,
             "guideContext": context ? 1 : 0, "bundled": bundled.count,
             "entries": count, "memoryHits": hits.count,
             "attached": passage == nil ? 0 : 1, "threeTypes": complete ? 1 : 0,
-          ], "smoke-v61-build9.json")
+          ], "smoke-unified-v62.json")
         status = "Ready"
       }
     } catch { fail(error) }
@@ -224,17 +251,27 @@ struct Saved: Codable, Identifiable {
     working = false
     status = hits.isEmpty ? "No matches" : "Ready"
   }
+  func switchMode(_ next: Mode) {
+    guard !working, next != mode else { return }
+    mode = next
+    liveInput = ""
+    if canSave {
+      do {
+        try write(Active(version: 1, session: Saved(mode: mode.rawValue, turns: turns)), "active-v62.json")
+      } catch { problem = error.localizedDescription }
+    }
+  }
   func reset(_ newMode: Mode) {
     guard !working else { return }
+    mode = newMode
     turns = []
     selected = nil
-    mode = newMode
     message = ""
     status = "Ready"
     liveInput = ""
   }
   func snapshot() {
-    guard !turns.isEmpty else { return }
+    guard canSave, !turns.isEmpty else { return }
     let updated = Array(([Saved(mode: mode.rawValue, turns: turns)] + history).prefix(30))
     do {
       try write(updated, "history.json")
@@ -243,6 +280,7 @@ struct Saved: Codable, Identifiable {
     } catch { fail(error) }
   }
   func delete(_ offsets: IndexSet) {
+    guard canSave else { return }
     var updated = history
     updated.remove(atOffsets: offsets)
     do {
@@ -262,8 +300,51 @@ struct Saved: Codable, Identifiable {
   }
   func stop() { request?.cancel() }
   func send() {
-    guard let e = engine, !working else { return }
+    guard !working else { return }
     let q = message
+    if q == "/python" {
+      tab = 3
+      message = ""
+      return
+    }
+    do {
+      if let intent = try Intent.parse(q, automatic: automatic && mode == .tuned && selected == nil)
+      {
+        working = true
+        message = ""
+        pending = q
+        partial = ""
+        liveInput = ""
+        status = "Reading locally…"
+        request = Task {
+          defer {
+            working = false
+            pending = ""
+            request = nil
+          }
+          do {
+            let reply = try await coordinator.run(q, intent, provider: self)
+            try Task.checkCancellation()
+            turns.append(reply)
+            status = reply.reason
+          } catch is CancellationError {
+            message = q
+            status = "Stopped"
+          } catch {
+            message = q
+            fail(error)
+          }
+        }
+        return
+      }
+    } catch {
+      problem = error.localizedDescription
+      return
+    }
+    guard let e = engine else {
+      problem = "Model unavailable. Try /capabilities for local reads."
+      return
+    }
     guard !q.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return }
     let call: Call
     do { call = try Call(q) } catch {
@@ -272,7 +353,8 @@ struct Saved: Codable, Identifiable {
     }
     let pinned = selected
     let draft = mode == .draft
-    let tuned = mode == .tuned
+    let activeMode = mode
+    let tuned = activeMode.usesProjection
     pending = q
     partial = ""
     working = true
@@ -288,7 +370,8 @@ struct Saved: Codable, Identifiable {
       }
       do {
         let plan = try await e.plan(
-          call, history: turns, pinned: pinned, draft: draft, automatic: automatic, infer: tuned)
+          call, history: turns, pinned: pinned, draft: draft, automatic: automatic, infer: tuned,
+          legacyEvidence: activeMode == .legacy)
         try Task.checkCancellation()
         let p: Input
         let source: Passage?
@@ -337,7 +420,7 @@ struct Saved: Codable, Identifiable {
             Turn(
               question: q, answer: answer, source: p.citations ?? source?.citation, prompt: p.text,
               reason: stopReason,
-              tuned: tuned, draft: draft, action: p.decodedCall ?? p.action))
+              tuned: tuned, draft: draft, action: p.decodedCall ?? p.action, modeID: activeMode.rawValue))
         } else {
           message = q
         }

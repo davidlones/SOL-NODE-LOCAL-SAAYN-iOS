@@ -14,6 +14,9 @@ extension Color {
       TabView(selection: $store.tab) {
         Conversation().tabItem { Label("Chat", systemImage: "bubble.left.and.bubble.right") }.tag(0)
         LibraryView().tabItem { Label("Library", systemImage: "books.vertical") }.tag(1)
+        LabEditor().tabItem {
+          Label("Sandbox", systemImage: "chevron.left.forwardslash.chevron.right")
+        }.tag(3)
         Node().tabItem { Label("Node", systemImage: "waveform.path.ecg") }.tag(2)
       }
       .environmentObject(store).preferredColorScheme(.dark).tint(.sun)
@@ -29,6 +32,31 @@ extension Color {
     }
   }
 }
+private struct ModeBar: View {
+  @EnvironmentObject var s: Store
+  @Environment(\.dynamicTypeSize) private var typeSize
+  var body: some View {
+    VStack(spacing: 6) {
+      LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 3),
+                               count: typeSize >= .xxLarge ? 2 : 4), spacing: 3) {
+        ForEach(Mode.allCases) { mode in
+          let active = s.mode == mode
+          Button { s.switchMode(mode) } label: {
+            Text(mode.label).font(.subheadline.weight(.semibold))
+              .lineLimit(typeSize.isAccessibilitySize ? 2 : 1).minimumScaleFactor(0.8)
+              .frame(maxWidth: .infinity, minHeight: 44)
+              .foregroundStyle(active ? Color.night : Color.white)
+              .background(active ? Color.sun : Color.clear, in: RoundedRectangle(cornerRadius: 10))
+              .contentShape(Rectangle())
+          }.buttonStyle(.plain)
+            .accessibilityAddTraits(active ? .isSelected : [])
+            .accessibilityHint(mode.summary)
+        }
+      }.padding(3).background(Color.slate, in: RoundedRectangle(cornerRadius: 13))
+      Text(s.mode.summary).font(.caption).foregroundStyle(.secondary)
+    }.padding(.horizontal)
+  }
+}
 struct Conversation: View {
   @EnvironmentObject var s: Store
   @State private var archive = false
@@ -39,21 +67,7 @@ struct Conversation: View {
   var body: some View {
     NavigationStack {
       VStack(spacing: 10) {
-        Picker(
-          "Model",
-          selection: Binding(
-            get: { s.mode },
-            set: { mode in
-              if s.turns.isEmpty {
-                s.mode = mode
-              } else if s.mode != mode {
-                target = mode
-                confirm = true
-              }
-            })
-        ) { ForEach(Mode.allCases) { Text($0.rawValue).tag($0) } }.pickerStyle(.segmented).padding(
-          .horizontal
-        ).disabled(s.working)
+        ModeBar().disabled(s.working)
         HStack {
           if s.mode != .draft && s.selected == nil {
             Toggle("Auto search", isOn: $s.automatic)
@@ -87,7 +101,7 @@ struct Conversation: View {
                 Message(
                   question: turn.request ?? turn.question, answer: turn.answer, prompt: turn.prompt,
                   caption: [turn.source, turn.reason].compactMap { $0 }.joined(separator: " · "),
-                  action: turn.action
+                  action: turn.action, details: turn
                 ).id(turn.id)
               }
               if !s.pending.isEmpty {
@@ -131,12 +145,11 @@ struct Conversation: View {
           }
           .accessibilityLabel(s.pending.isEmpty ? "Send" : "Stop")
           .disabled(
-            s.engine == nil
-              || (s.pending.isEmpty
-                && (s.working || s.message.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty))
+            (s.pending.isEmpty
+              && (s.working || s.message.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty))
           )
         }.padding(.horizontal).padding(.bottom, 6)
-      }.background(Color.night).navigationTitle("Sol v6.1").navigationBarTitleDisplayMode(.inline)
+      }.background(Color.night).navigationTitle("Sol").navigationBarTitleDisplayMode(.inline)
         .toolbar {
           ToolbarItem(placement: .topBarLeading) {
             Button("Saved", systemImage: "clock.arrow.circlepath") { archive = true }.disabled(
@@ -151,6 +164,10 @@ struct Conversation: View {
           }
           ToolbarItem(placement: .topBarTrailing) {
             Menu {
+              Button("Check battery") { s.message = "/battery" }
+              Button("Sandbox") { s.tab = 3 }
+              NavigationLink("Unified Clock") { ClockPanel() }
+              NavigationLink("Cloud reasoning") { CloudPanel() }
               Button("Save conversation", systemImage: "bookmark") { s.snapshot() }.disabled(
                 s.turns.isEmpty || s.history.count >= 30)
               Button("New conversation", systemImage: "square.and.pencil") {
@@ -178,6 +195,16 @@ struct Conversation: View {
       Text(
         "Ask me directly, or edit a starter before sending. Try “Please show the full README”. Cache only reads complete guide answers."
       ).font(.subheadline).foregroundStyle(.secondary)
+      if s.mode == .tuned && s.automatic && s.selected == nil {
+        Button("Battery and where to find it") {
+          s.message =
+            "How much battery do you have remaining, and where can I see that information?"
+          focused = true
+        }
+        Text(
+          "Auto uses local rules for device reads and selected guide topics. Try /capabilities. Cloud requests require review."
+        ).font(.caption)
+      }
       ForEach(Array(Call.starters.indices), id: \.self) { i in
         let starter = Call.starters[i]
         Button {
@@ -208,6 +235,7 @@ struct Conversation: View {
 struct Message: View {
   let question: String, answer: String, prompt: String, caption: String
   var action: String? = nil
+  var details: Turn? = nil
   var body: some View {
     VStack(alignment: .leading, spacing: 10) {
       Text(verbatim: question).textSelection(.enabled).padding(13).background(
@@ -218,6 +246,10 @@ struct Message: View {
         Label("SOL", systemImage: "sun.max.fill").font(.caption.bold()).foregroundStyle(Color.sun)
         if action == "cache only" {
           Text("Cache only").font(.caption).foregroundStyle(Color.sea)
+        } else if details?.observations != nil {
+          Text("Local controller").font(.caption).foregroundStyle(Color.sea)
+        } else if details?.reason == "Reviewed cloud response" {
+          Text("SOL-37").font(.caption).foregroundStyle(Color.sun)
         } else if !prompt.isEmpty && action != nil {
           Text("Generated reply").font(.caption).foregroundStyle(.secondary)
         }
@@ -228,6 +260,16 @@ struct Message: View {
         VStack(alignment: .leading, spacing: 8) {
           Text(caption).foregroundStyle(Color.sea)
           if let action { Text("Function · " + action) }
+          if let id = details?.modeID, let mode = Mode(rawValue: id) { Text(mode.label) }
+          if let details, !details.prompt.isEmpty {
+            Text(details.tuned ? "SAAYN · dialogue-v61-pairs" : "SAAYN · original")
+          }
+          if let observations = details?.observations {
+            ForEach(observations, id: \.callID) { obs in
+              Text(obs.provider + " · " + obs.target + " · " + obs.source + " · " + obs.unit)
+              Text("Captured " + obs.capturedAt.formatted() + " · " + obs.status.rawValue)
+            }
+          }
           if !prompt.isEmpty {
             DisclosureGroup("Exact input sent to the model") {
               Text(verbatim: prompt).font(.footnote.monospaced()).textSelection(.enabled)
@@ -251,15 +293,21 @@ struct SavedView: View {
             NavigationLink {
               ScrollView {
                 VStack(spacing: 20) {
+                  Button("Resume a copy in Chat") {
+                    s.reset(Mode(rawValue: item.mode) ?? .tuned)
+                    s.turns = item.turns
+                    dismiss()
+                  }.disabled(s.working || !s.turns.isEmpty)
+                  if !s.turns.isEmpty { Text("Save or clear Chat before resuming a snapshot.") }
                   ForEach(item.turns) { t in
                     Message(
                       question: t.request ?? t.question, answer: t.answer, prompt: t.prompt,
                       caption: [t.source, t.reason].compactMap { $0 }.joined(separator: " · "),
-                      action: t.action)
+                      action: t.action, details: t)
                   }
                 }.padding()
               }
-              .navigationTitle(item.mode)
+              .navigationTitle(Mode(rawValue: item.mode)?.label ?? item.mode)
             } label: {
               VStack(alignment: .leading) {
                 Text(item.turns.first?.request ?? item.turns.first?.question ?? "Conversation")

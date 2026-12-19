@@ -18,7 +18,7 @@ enum Guide {
       text: """
         You can tell me exactly how to answer.
 
-        With Sol v6.1 and Auto search on, ask me directly. I use a separate fine-tuned projection to write a search call or request up to two guide sections. For example, ask about importing notes and saving chats. You can also type /readme(section=imports) yourself. Sections are overview, calls, models, search, imports, history and node. Only an explicit cache_only=true call returns a saved reply. I can misread a request. To choose yourself, type a call at the beginning of a message. Leave the question outside the parentheses. The Cache only switch edits the same text that you can type. Each setting applies to one message. Nothing runs until you press Send.
+        With the default model and Auto search on, ask me directly. I use a separate fine-tuned projection to write a search call or request up to two guide sections. For example, ask about importing notes and saving chats. You can also type /readme(section=imports) yourself. Sections are overview, calls, models, search, imports, history and node. Only an explicit cache_only=true call returns a saved reply. I can misread a request. To choose yourself, type a call at the beginning of a message. Leave the question outside the parentheses. The Cache only switch edits the same text that you can type. Each setting applies to one message. Nothing runs until you press Send.
 
         /readme(cache_only=true)
         Returns this complete guide, including every section, as a single saved-text reply.
@@ -37,7 +37,7 @@ enum Guide {
       text: """
         I have three modes. Here’s how I’d choose between them.
 
-        Sol v6.1 is the default for conversation. It uses the spreadsheet-derived GPT-2 weights with a trained replacement for the final transformer block’s feed-forward output projection. Original uses the unchanged weights. Both use the same token embeddings for retrieval. Switching models asks you to start over when there are turns on screen. Save a snapshot first if you need it.
+        The tuned model is the default for conversation. It uses the spreadsheet-derived GPT-2 weights with a trained replacement for the final transformer block’s feed-forward output projection. Original uses the unchanged weights. Both use the same token embeddings for retrieval. Switch modes at the top of Chat without clearing the conversation. The previous version uses build 9 routing and guide excerpts. Both tuned modes share the same weights.
 
         Draft continues your text with the original model. Use a sentence fragment and see how it continues. Prior turns are excluded. You can attach a passage manually to draft against a source. An explicit Readme request can also supply a guide passage.
 
@@ -59,7 +59,7 @@ enum Guide {
       text: """
         Here’s how to import notes from Files so I can search them.
 
-        In Library, tap Import and select UTF-8 Markdown, plain text or a Sol JSON export. The export is an array of objects with name and text fields. The bundled Desktop Sol documents are a snapshot from build time. Editing a file on the Mac does not update this copy. Import changed files or rebuild to refresh the snapshot.
+        In Library, tap Import and select UTF-8 Markdown, plain text or a Sol JSON export. The export is an array of objects with name and text fields. The bundled documents are a snapshot from build time. Editing a file on the Mac does not update this copy. Import changed files or rebuild to refresh the snapshot.
 
         The index accepts up to 500 notes, 5 MB of text, 12,000 passages and 65,000 distinct indexed terms, including bundled material. Try a smaller group if an import fails. Removing imports keeps the built-in library, original files and any excerpts already copied into saved conversations.
 
@@ -74,7 +74,7 @@ enum Guide {
 
         To test short-term recall, say Hello! My name is Alex. Then ask What is my name? Expand Reply details to check whether the introduction is still present. Only recent eligible turns fit in the prompt. Cached chapters are excluded from dialogue history so a long guide does not crowd out your question. Ask a Readme question to retrieve the relevant part again.
 
-        New conversation clears unsaved turns and detaches the current excerpt. It does not erase Library or your snapshots. Unsaved conversations can disappear when the app exits. This is temporary prompt history, not ongoing weight training.
+        New conversation clears unsaved turns and detaches the current excerpt. It does not erase Library or your snapshots. Sol saves your active chat on this phone. Save a snapshot before clearing Chat. To continue a copy, open Saved from an empty Chat and tap Resume. This is temporary prompt history, not ongoing weight training.
         """),
     Note(
       name: "Sol README · Node and troubleshooting",
@@ -85,7 +85,7 @@ enum Guide {
 
         In the next-token diagnostic, use Hello and run the check. The original weights should predict token 11, a comma. This checks one prediction independently of conversation tuning. It does not measure answer quality.
 
-        If Chat asks for a source, try a more specific phrase, check the automatic search setting or pin a Library result. If you want the exact instructions in this guide, use Cache only. If a response stops abruptly, look at the stop reason, shorten the question or detach a long source. During startup, wait for indexing to finish. A new launch rebuilds the local index.
+        If Chat asks for a source, try a more specific phrase, check the automatic search setting or pin a Library result. If you want the exact instructions in this guide, use Cache only. If a response stops abruptly, look at the stop reason, shorten the question or detach a long source. During startup, wait for indexing to finish. A new launch rebuilds the local index.\n\n        In Sol, try /battery, /storage, /network, /status, /saayn or /capabilities. Use /android device.battery to address a local read. Auto can combine guide text with live readings. Reply details distinguish controller answers from generated replies. Cloud reasoning requires a separate review. Sandbox saves code without running it. Open Node for Services, Camera and display, and Unified Clock.
         """),
   ]
   static let full =

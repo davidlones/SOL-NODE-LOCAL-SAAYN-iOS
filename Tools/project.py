@@ -1,6 +1,6 @@
 """Generate a standalone, dependency-free Xcode application target."""
 from pathlib import Path
-import json
+import json,sys
 path=Path('SolPhone.xcodeproj')
 path.mkdir(exist_ok=True)
 objects={}
@@ -23,6 +23,7 @@ def configs(settings):
     return put('XCConfigurationList',buildConfigurations=cs,defaultConfigurationIsVisible=0,defaultConfigurationName='Release')
 files=[];src=[];res=[]
 for f in sorted(Path('App').glob('*.swift'))+sorted(Path('Core').glob('*'))+[Path('Resources/model.bin'),Path('Resources/functions.bin'),Path('Resources/tokenizer.json'),Path('Resources/Sol-notes.json'),Path('LICENSE'),Path('App/Assets.xcassets')]:
+    if '--without-model' in sys.argv and f.parent == Path("Resources"): continue
     if f.name.startswith('.'): continue
     kind={'.swift':'sourcecode.swift','.c':'sourcecode.c.c','.h':'sourcecode.c.h','.xcassets':'folder.assetcatalog','.json':'text.json'}.get(f.suffix,'file')
     ref=put('PBXFileReference',lastKnownFileType=kind,path=str(f),sourceTree='<group>')
@@ -33,12 +34,12 @@ app=put('PBXFileReference',explicitFileType='wrapper.application',path='SolPhone
 products=group([app])
 settings=dict(PRODUCT_NAME='SolPhone',PRODUCT_BUNDLE_IDENTIFIER='one.system42.solphone',SWIFT_VERSION='5.0',
               TARGETED_DEVICE_FAMILY='1',SUPPORTED_PLATFORMS='iphoneos iphonesimulator',SDKROOT='iphoneos',
-              IPHONEOS_DEPLOYMENT_TARGET='17.0',GENERATE_INFOPLIST_FILE='YES',INFOPLIST_KEY_CFBundleDisplayName='Sol',
+              IPHONEOS_DEPLOYMENT_TARGET='17.0',GENERATE_INFOPLIST_FILE='YES',INFOPLIST_KEY_CFBundleDisplayName='Sol',INFOPLIST_KEY_NSLocationWhenInUseUsageDescription='Show a single location fix when requested.',INFOPLIST_KEY_NSMotionUsageDescription='Measure motion on request.',INFOPLIST_KEY_NSMicrophoneUsageDescription='Include sound when you record local video.',INFOPLIST_KEY_NSCameraUsageDescription='Record video locally when requested.',
               INFOPLIST_KEY_UILaunchScreen_Generation='YES',INFOPLIST_KEY_UIApplicationSceneManifest_Generation='YES',
               INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone='UIInterfaceOrientationPortrait',
               ASSETCATALOG_COMPILER_APPICON_NAME='AppIcon',
               SWIFT_OBJC_BRIDGING_HEADER='Core/Sol.h',OTHER_LDFLAGS=['-framework','Accelerate'],
-              GCC_PREPROCESSOR_DEFINITIONS=['ACCELERATE_NEW_LAPACK=1'],MARKETING_VERSION='6.1',CURRENT_PROJECT_VERSION='9')
+              GCC_PREPROCESSOR_DEFINITIONS=['ACCELERATE_NEW_LAPACK=1'],MARKETING_VERSION='6.2',CURRENT_PROJECT_VERSION='12')
 target=put('PBXNativeTarget',name='SolPhone',productName='SolPhone',productReference=app,
     productType='com.apple.product-type.application',buildConfigurationList=configs(settings),
     buildPhases=[phase('Sources',src),phase('Frameworks',[]),phase('Resources',res)],buildRules=[],dependencies=[])

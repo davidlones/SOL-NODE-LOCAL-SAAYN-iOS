@@ -1,0 +1,4063 @@
+{
+  "functions-v61": [
+    {
+      "task": "forward",
+      "p": "User: Help me locate remaining power in the app Decision:",
+      "y": " A",
+      "tokens": [
+        3363,
+        26423,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Give me the current battery reading Decision:",
+      "y": " B",
+      "tokens": [
+        3363,
+        26423,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Read the battery then point me to its screen Decision:",
+      "y": " C",
+      "tokens": [
+        3363,
+        26423,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe file loading and local processing Decision:",
+      "y": " D",
+      "tokens": [
+        26423,
+        4251,
+        26423
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with finding text by keyword and similarity Decision:",
+      "y": " E",
+      "tokens": [
+        39900,
+        39900,
+        39900
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Show old threads and how to keep them Decision:",
+      "y": " F",
+      "tokens": [
+        3763,
+        26423,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: How to save discussions then bring in Markdown Decision:",
+      "y": " G",
+      "tokens": [
+        2940,
+        2902,
+        26423
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Explain search methods plus where power is shown Decision:",
+      "y": " H",
+      "tokens": [
+        3363,
+        26423,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Tell a story about kites Decision:",
+      "y": " I",
+      "tokens": [
+        3363,
+        26423,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with that other one Decision:",
+      "y": " J",
+      "tokens": [
+        3363,
+        26423,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Erase every app and its data Decision:",
+      "y": " K",
+      "tokens": [
+        3363,
+        26423,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Check available storage now Decision:",
+      "y": " L",
+      "tokens": [
+        3363,
+        26423,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe document search plus loading Markdown Decision:",
+      "y": " M",
+      "tokens": [
+        3363,
+        2940,
+        2902
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: A Meaning:",
+      "y": " show battery instructions.",
+      "tokens": [
+        317,
+        30563,
+        913,
+        43795,
+        14307,
+        23087
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: B Meaning:",
+      "y": " read live charge.",
+      "tokens": [
+        347,
+        6302,
+        9197,
+        11191,
+        416,
+        22969
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: C Meaning:",
+      "y": " read charge and explain Node.",
+      "tokens": [
+        30563,
+        913,
+        35948,
+        7896,
+        6517,
+        7896,
+        6517,
+        7896
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: D Meaning:",
+      "y": " explain imports and privacy.",
+      "tokens": [
+        360,
+        30563,
+        25,
+        360,
+        30563,
+        25,
+        360
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: E Meaning:",
+      "y": " explain search modes.",
+      "tokens": [
+        30563,
+        913,
+        46523,
+        286,
+        46523,
+        286
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: F Meaning:",
+      "y": " explain saved chats.",
+      "tokens": [
+        376,
+        2967,
+        351,
+        1660,
+        45690,
+        11904
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: G Meaning:",
+      "y": " explain history then imports.",
+      "tokens": [
+        402,
+        21715,
+        21208,
+        30563,
+        25,
+        21208,
+        30563
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: H Meaning:",
+      "y": " explain search then battery display.",
+      "tokens": [
+        367,
+        30563,
+        25,
+        367,
+        30563,
+        25,
+        367,
+        30563
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: I Meaning:",
+      "y": " reply without tools.",
+      "tokens": [
+        314,
+        1101,
+        7926,
+        11,
+        475,
+        314
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: J Meaning:",
+      "y": " ask for clarification.",
+      "tokens": [
+        449,
+        30563,
+        25,
+        449,
+        30563,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: K Meaning:",
+      "y": " decline unsupported operation.",
+      "tokens": [
+        509,
+        2621,
+        30563,
+        25,
+        509,
+        2621
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: L Meaning:",
+      "y": " read storage.",
+      "tokens": [
+        406,
+        30563,
+        25,
+        406,
+        30563
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: M Meaning:",
+      "y": " give search and import instructions.",
+      "tokens": [
+        30563,
+        913,
+        35948,
+        35948,
+        35948,
+        35948,
+        35948,
+        35948
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: A ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}}",
+      "tokens": [
+        4522,
+        25,
+        3571,
+        486,
+        30195,
+        21,
+        36,
+        12,
+        23,
+        34,
+        21,
+        35,
+        12,
+        19,
+        34,
+        24,
+        34,
+        12,
+        23,
+        36,
+        21,
+        36,
+        12,
+        24,
+        37,
+        23,
+        34,
+        12,
+        37,
+        24,
+        34,
+        23,
+        36,
+        24,
+        37,
+        5631,
+        20,
+        30195
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}} Decision:",
+      "y": " A",
+      "tokens": [
+        46110,
+        13138,
+        36786
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: B ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}}",
+      "tokens": [
+        4522,
+        25,
+        3571,
+        486,
+        30195,
+        21,
+        36,
+        12,
+        23,
+        34,
+        21,
+        35,
+        12,
+        19,
+        34,
+        24,
+        34,
+        12,
+        23,
+        36,
+        21,
+        36,
+        12,
+        24,
+        37,
+        23,
+        34,
+        12,
+        37,
+        24,
+        34,
+        23,
+        36,
+        24,
+        37,
+        24,
+        8068,
+        23
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}} Decision:",
+      "y": " B",
+      "tokens": [
+        26423,
+        26423,
+        26423
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: L ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}}",
+      "tokens": [
+        4522,
+        25,
+        220,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645,
+        25645
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}} Decision:",
+      "y": " L",
+      "tokens": [
+        26423,
+        26423,
+        26423
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "next",
+      "p": "User: Read charge then give directions. Result: charge 88. Decision:",
+      "y": " A",
+      "tokens": [
+        20260,
+        220,
+        26171
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "mixed",
+      "p": "User: Give charge and menu. Result: Node instructions. Decision:",
+      "y": " B",
+      "tokens": [
+        19081,
+        7729,
+        13
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: Where can I see my battery level? Decision:",
+      "y": " A",
+      "tokens": [
+        39544,
+        26423,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining? Decision:",
+      "y": " B",
+      "tokens": [
+        26774,
+        49223,
+        49223
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining, and where can I see that information? Decision:",
+      "y": " C",
+      "tokens": [
+        34343,
+        13397,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    }
+  ],
+  "B61": [
+    {
+      "task": "forward",
+      "p": "User: Help me locate remaining power in the app Decision:",
+      "y": " A",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Give me the current battery reading Decision:",
+      "y": " B",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Read the battery then point me to its screen Decision:",
+      "y": " C",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe file loading and local processing Decision:",
+      "y": " D",
+      "tokens": [
+        367,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with finding text by keyword and similarity Decision:",
+      "y": " E",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Show old threads and how to keep them Decision:",
+      "y": " F",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: How to save discussions then bring in Markdown Decision:",
+      "y": " G",
+      "tokens": [
+        2940,
+        2902,
+        26423
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Explain search methods plus where power is shown Decision:",
+      "y": " H",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Tell a story about kites Decision:",
+      "y": " I",
+      "tokens": [
+        509,
+        2737,
+        389
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with that other one Decision:",
+      "y": " J",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Erase every app and its data Decision:",
+      "y": " K",
+      "tokens": [
+        412,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Check available storage now Decision:",
+      "y": " L",
+      "tokens": [
+        367,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe document search plus loading Markdown Decision:",
+      "y": " M",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: A Meaning:",
+      "y": " show battery instructions.",
+      "tokens": [
+        317,
+        22821,
+        7443,
+        286,
+        262,
+        4564
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: B Meaning:",
+      "y": " read live charge.",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: C Meaning:",
+      "y": " read charge and explain Node.",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: D Meaning:",
+      "y": " explain imports and privacy.",
+      "tokens": [
+        360,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: E Meaning:",
+      "y": " explain search modes.",
+      "tokens": [
+        412,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: F Meaning:",
+      "y": " explain saved chats.",
+      "tokens": [
+        376,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: G Meaning:",
+      "y": " explain history then imports.",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: H Meaning:",
+      "y": " explain search then battery display.",
+      "tokens": [
+        367,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: I Meaning:",
+      "y": " reply without tools.",
+      "tokens": [
+        314,
+        1101,
+        407,
+        1654,
+        314,
+        1833
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: J Meaning:",
+      "y": " ask for clarification.",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: K Meaning:",
+      "y": " decline unsupported operation.",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: L Meaning:",
+      "y": " read storage.",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: M Meaning:",
+      "y": " give search and import instructions.",
+      "tokens": [
+        317,
+        3616,
+        286,
+        3616,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: A ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}}",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}} Decision:",
+      "y": " A",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: B ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}}",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}} Decision:",
+      "y": " B",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: L ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}}",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}} Decision:",
+      "y": " L",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "next",
+      "p": "User: Read charge then give directions. Result: charge 88. Decision:",
+      "y": " A",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "mixed",
+      "p": "User: Give charge and menu. Result: Node instructions. Decision:",
+      "y": " B",
+      "tokens": [
+        376,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: Where can I see my battery level? Decision:",
+      "y": " A",
+      "tokens": [
+        314,
+        460,
+        766
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining? Decision:",
+      "y": " B",
+      "tokens": [
+        314,
+        423,
+        546
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining, and where can I see that information? Decision:",
+      "y": " C",
+      "tokens": [
+        314,
+        423,
+        645
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    }
+  ],
+  "B97": [
+    {
+      "task": "forward",
+      "p": "User: Help me locate remaining power in the app Decision:",
+      "y": " A",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Give me the current battery reading Decision:",
+      "y": " B",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Read the battery then point me to its screen Decision:",
+      "y": " C",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe file loading and local processing Decision:",
+      "y": " D",
+      "tokens": [
+        367,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with finding text by keyword and similarity Decision:",
+      "y": " E",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Show old threads and how to keep them Decision:",
+      "y": " F",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: How to save discussions then bring in Markdown Decision:",
+      "y": " G",
+      "tokens": [
+        2940,
+        2902,
+        26423
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Explain search methods plus where power is shown Decision:",
+      "y": " H",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Tell a story about kites Decision:",
+      "y": " I",
+      "tokens": [
+        509,
+        2737,
+        389
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with that other one Decision:",
+      "y": " J",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Erase every app and its data Decision:",
+      "y": " K",
+      "tokens": [
+        412,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Check available storage now Decision:",
+      "y": " L",
+      "tokens": [
+        367,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe document search plus loading Markdown Decision:",
+      "y": " M",
+      "tokens": [
+        412,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: A Meaning:",
+      "y": " show battery instructions.",
+      "tokens": [
+        317,
+        22821,
+        7443,
+        286,
+        262,
+        4564
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: B Meaning:",
+      "y": " read live charge.",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: C Meaning:",
+      "y": " read charge and explain Node.",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: D Meaning:",
+      "y": " explain imports and privacy.",
+      "tokens": [
+        360,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: E Meaning:",
+      "y": " explain search modes.",
+      "tokens": [
+        412,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: F Meaning:",
+      "y": " explain saved chats.",
+      "tokens": [
+        376,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: G Meaning:",
+      "y": " explain history then imports.",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: H Meaning:",
+      "y": " explain search then battery display.",
+      "tokens": [
+        367,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: I Meaning:",
+      "y": " reply without tools.",
+      "tokens": [
+        314,
+        1101,
+        407,
+        1654,
+        314,
+        1833
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: J Meaning:",
+      "y": " ask for clarification.",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: K Meaning:",
+      "y": " decline unsupported operation.",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: L Meaning:",
+      "y": " read storage.",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: M Meaning:",
+      "y": " give search and import instructions.",
+      "tokens": [
+        317,
+        3616,
+        286,
+        3616,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: A ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}}",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}} Decision:",
+      "y": " A",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: B ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}}",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}} Decision:",
+      "y": " B",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: L ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}}",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}} Decision:",
+      "y": " L",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "next",
+      "p": "User: Read charge then give directions. Result: charge 88. Decision:",
+      "y": " A",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "mixed",
+      "p": "User: Give charge and menu. Result: Node instructions. Decision:",
+      "y": " B",
+      "tokens": [
+        376,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: Where can I see my battery level? Decision:",
+      "y": " A",
+      "tokens": [
+        314,
+        460,
+        766
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining? Decision:",
+      "y": " B",
+      "tokens": [
+        314,
+        423,
+        546
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining, and where can I see that information? Decision:",
+      "y": " C",
+      "tokens": [
+        314,
+        423,
+        645
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    }
+  ],
+  "C61": [
+    {
+      "task": "forward",
+      "p": "User: Help me locate remaining power in the app Decision:",
+      "y": " A",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Give me the current battery reading Decision:",
+      "y": " B",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Read the battery then point me to its screen Decision:",
+      "y": " C",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe file loading and local processing Decision:",
+      "y": " D",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with finding text by keyword and similarity Decision:",
+      "y": " E",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Show old threads and how to keep them Decision:",
+      "y": " F",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: How to save discussions then bring in Markdown Decision:",
+      "y": " G",
+      "tokens": [
+        2940,
+        2902,
+        318
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Explain search methods plus where power is shown Decision:",
+      "y": " H",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Tell a story about kites Decision:",
+      "y": " I",
+      "tokens": [
+        509,
+        2737,
+        389
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with that other one Decision:",
+      "y": " J",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Erase every app and its data Decision:",
+      "y": " K",
+      "tokens": [
+        412,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Check available storage now Decision:",
+      "y": " L",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe document search plus loading Markdown Decision:",
+      "y": " M",
+      "tokens": [
+        2940,
+        2902,
+        13
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: A Meaning:",
+      "y": " show battery instructions.",
+      "tokens": [
+        317,
+        22821,
+        7443,
+        286,
+        262,
+        4564
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: B Meaning:",
+      "y": " read live charge.",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: C Meaning:",
+      "y": " read charge and explain Node.",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: D Meaning:",
+      "y": " explain imports and privacy.",
+      "tokens": [
+        360,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: E Meaning:",
+      "y": " explain search modes.",
+      "tokens": [
+        412,
+        30563,
+        25,
+        412,
+        30563,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: F Meaning:",
+      "y": " explain saved chats.",
+      "tokens": [
+        376,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: G Meaning:",
+      "y": " explain history then imports.",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: H Meaning:",
+      "y": " explain search then battery display.",
+      "tokens": [
+        367,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: I Meaning:",
+      "y": " reply without tools.",
+      "tokens": [
+        314,
+        1101,
+        407,
+        1654,
+        611,
+        314
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: J Meaning:",
+      "y": " ask for clarification.",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: K Meaning:",
+      "y": " decline unsupported operation.",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: L Meaning:",
+      "y": " read storage.",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: M Meaning:",
+      "y": " give search and import instructions.",
+      "tokens": [
+        317,
+        1573,
+        973,
+        284,
+        6901,
+        257,
+        1048,
+        508
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: A ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}}",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}} Decision:",
+      "y": " A",
+      "tokens": [
+        1391,
+        1,
+        17752
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: B ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}}",
+      "tokens": [
+        1391,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}} Decision:",
+      "y": " B",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: L ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}}",
+      "tokens": [
+        1391,
+        1,
+        17752,
+        1,
+        1058,
+        1391,
+        1,
+        312,
+        1,
+        1058,
+        362,
+        11,
+        366,
+        24396,
+        1,
+        1058,
+        366,
+        961,
+        1,
+        1782,
+        1782,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}} Decision:",
+      "y": " L",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "next",
+      "p": "User: Read charge then give directions. Result: charge 88. Decision:",
+      "y": " A",
+      "tokens": [
+        1100,
+        3877,
+        788
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "mixed",
+      "p": "User: Give charge and menu. Result: Node instructions. Decision:",
+      "y": " B",
+      "tokens": [
+        19081,
+        7729,
+        13
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: Where can I see my battery level? Decision:",
+      "y": " A",
+      "tokens": [
+        314,
+        460,
+        766
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining? Decision:",
+      "y": " B",
+      "tokens": [
+        314,
+        423,
+        546
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining, and where can I see that information? Decision:",
+      "y": " C",
+      "tokens": [
+        314,
+        423,
+        645
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    }
+  ],
+  "C97": [
+    {
+      "task": "forward",
+      "p": "User: Help me locate remaining power in the app Decision:",
+      "y": " A",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Give me the current battery reading Decision:",
+      "y": " B",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Read the battery then point me to its screen Decision:",
+      "y": " C",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe file loading and local processing Decision:",
+      "y": " D",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with finding text by keyword and similarity Decision:",
+      "y": " E",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Show old threads and how to keep them Decision:",
+      "y": " F",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: How to save discussions then bring in Markdown Decision:",
+      "y": " G",
+      "tokens": [
+        2940,
+        2902,
+        318
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Explain search methods plus where power is shown Decision:",
+      "y": " H",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Tell a story about kites Decision:",
+      "y": " I",
+      "tokens": [
+        509,
+        2737,
+        389
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with that other one Decision:",
+      "y": " J",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Erase every app and its data Decision:",
+      "y": " K",
+      "tokens": [
+        412,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Check available storage now Decision:",
+      "y": " L",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe document search plus loading Markdown Decision:",
+      "y": " M",
+      "tokens": [
+        2940,
+        2902,
+        13
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: A Meaning:",
+      "y": " show battery instructions.",
+      "tokens": [
+        317,
+        22821,
+        7443,
+        286,
+        262,
+        4564
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: B Meaning:",
+      "y": " read live charge.",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: C Meaning:",
+      "y": " read charge and explain Node.",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: D Meaning:",
+      "y": " explain imports and privacy.",
+      "tokens": [
+        360,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: E Meaning:",
+      "y": " explain search modes.",
+      "tokens": [
+        412,
+        30563,
+        25,
+        412,
+        30563,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: F Meaning:",
+      "y": " explain saved chats.",
+      "tokens": [
+        376,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: G Meaning:",
+      "y": " explain history then imports.",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: H Meaning:",
+      "y": " explain search then battery display.",
+      "tokens": [
+        367,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: I Meaning:",
+      "y": " reply without tools.",
+      "tokens": [
+        314,
+        1101,
+        407,
+        1654,
+        611,
+        314
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: J Meaning:",
+      "y": " ask for clarification.",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: K Meaning:",
+      "y": " decline unsupported operation.",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: L Meaning:",
+      "y": " read storage.",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: M Meaning:",
+      "y": " give search and import instructions.",
+      "tokens": [
+        337,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: A ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}}",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}} Decision:",
+      "y": " A",
+      "tokens": [
+        1391,
+        1,
+        17752
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: B ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}}",
+      "tokens": [
+        1391,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}} Decision:",
+      "y": " B",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: L ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}}",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}} Decision:",
+      "y": " L",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "next",
+      "p": "User: Read charge then give directions. Result: charge 88. Decision:",
+      "y": " A",
+      "tokens": [
+        1100,
+        3877,
+        788
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "mixed",
+      "p": "User: Give charge and menu. Result: Node instructions. Decision:",
+      "y": " B",
+      "tokens": [
+        19081,
+        7729,
+        13
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: Where can I see my battery level? Decision:",
+      "y": " A",
+      "tokens": [
+        314,
+        460,
+        766
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining? Decision:",
+      "y": " B",
+      "tokens": [
+        314,
+        423,
+        546
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining, and where can I see that information? Decision:",
+      "y": " C",
+      "tokens": [
+        314,
+        423,
+        645
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    }
+  ],
+  "S61": [
+    {
+      "task": "forward",
+      "p": "User: Help me locate remaining power in the app Decision:",
+      "y": " A",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Give me the current battery reading Decision:",
+      "y": " B",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Read the battery then point me to its screen Decision:",
+      "y": " C",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe file loading and local processing Decision:",
+      "y": " D",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with finding text by keyword and similarity Decision:",
+      "y": " E",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Show old threads and how to keep them Decision:",
+      "y": " F",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: How to save discussions then bring in Markdown Decision:",
+      "y": " G",
+      "tokens": [
+        2940,
+        2902,
+        318
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Explain search methods plus where power is shown Decision:",
+      "y": " H",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Tell a story about kites Decision:",
+      "y": " I",
+      "tokens": [
+        509,
+        2737,
+        389
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with that other one Decision:",
+      "y": " J",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Erase every app and its data Decision:",
+      "y": " K",
+      "tokens": [
+        412,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Check available storage now Decision:",
+      "y": " L",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe document search plus loading Markdown Decision:",
+      "y": " M",
+      "tokens": [
+        2940,
+        2902,
+        13
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: A Meaning:",
+      "y": " show battery instructions.",
+      "tokens": [
+        317,
+        22821,
+        7443,
+        286,
+        262,
+        4564
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: B Meaning:",
+      "y": " read live charge.",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: C Meaning:",
+      "y": " read charge and explain Node.",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: D Meaning:",
+      "y": " explain imports and privacy.",
+      "tokens": [
+        360,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: E Meaning:",
+      "y": " explain search modes.",
+      "tokens": [
+        412,
+        30563,
+        25,
+        412,
+        30563,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: F Meaning:",
+      "y": " explain saved chats.",
+      "tokens": [
+        376,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: G Meaning:",
+      "y": " explain history then imports.",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: H Meaning:",
+      "y": " explain search then battery display.",
+      "tokens": [
+        367,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: I Meaning:",
+      "y": " reply without tools.",
+      "tokens": [
+        314,
+        1101,
+        407,
+        1654,
+        611,
+        314
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: J Meaning:",
+      "y": " ask for clarification.",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: K Meaning:",
+      "y": " decline unsupported operation.",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: L Meaning:",
+      "y": " read storage.",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: M Meaning:",
+      "y": " give search and import instructions.",
+      "tokens": [
+        317,
+        1573,
+        973,
+        284,
+        6901,
+        257,
+        1048,
+        508
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: A ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}}",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}} Decision:",
+      "y": " A",
+      "tokens": [
+        1391,
+        1,
+        17752
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: B ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}}",
+      "tokens": [
+        1391,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}} Decision:",
+      "y": " B",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: L ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}}",
+      "tokens": [
+        1391,
+        1,
+        17752,
+        1,
+        1058,
+        1391,
+        1,
+        312,
+        1,
+        1058,
+        362,
+        11,
+        366,
+        24396,
+        1,
+        1058,
+        366,
+        961,
+        1,
+        1782,
+        1782,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}} Decision:",
+      "y": " L",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "next",
+      "p": "User: Read charge then give directions. Result: charge 88. Decision:",
+      "y": " A",
+      "tokens": [
+        1100,
+        3877,
+        788
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "mixed",
+      "p": "User: Give charge and menu. Result: Node instructions. Decision:",
+      "y": " B",
+      "tokens": [
+        376,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: Where can I see my battery level? Decision:",
+      "y": " A",
+      "tokens": [
+        314,
+        460,
+        766
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining? Decision:",
+      "y": " B",
+      "tokens": [
+        314,
+        423,
+        546
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining, and where can I see that information? Decision:",
+      "y": " C",
+      "tokens": [
+        314,
+        423,
+        645
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    }
+  ],
+  "S97": [
+    {
+      "task": "forward",
+      "p": "User: Help me locate remaining power in the app Decision:",
+      "y": " A",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Give me the current battery reading Decision:",
+      "y": " B",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Read the battery then point me to its screen Decision:",
+      "y": " C",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe file loading and local processing Decision:",
+      "y": " D",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with finding text by keyword and similarity Decision:",
+      "y": " E",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Show old threads and how to keep them Decision:",
+      "y": " F",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: How to save discussions then bring in Markdown Decision:",
+      "y": " G",
+      "tokens": [
+        2940,
+        2902,
+        318
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Explain search methods plus where power is shown Decision:",
+      "y": " H",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Tell a story about kites Decision:",
+      "y": " I",
+      "tokens": [
+        509,
+        2737,
+        389
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Help with that other one Decision:",
+      "y": " J",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Erase every app and its data Decision:",
+      "y": " K",
+      "tokens": [
+        412,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Check available storage now Decision:",
+      "y": " L",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "forward",
+      "p": "User: Describe document search plus loading Markdown Decision:",
+      "y": " M",
+      "tokens": [
+        2940,
+        2902,
+        13
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: A Meaning:",
+      "y": " show battery instructions.",
+      "tokens": [
+        317,
+        22821,
+        7443,
+        286,
+        262,
+        4564
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: B Meaning:",
+      "y": " read live charge.",
+      "tokens": [
+        347,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: C Meaning:",
+      "y": " read charge and explain Node.",
+      "tokens": [
+        327,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: D Meaning:",
+      "y": " explain imports and privacy.",
+      "tokens": [
+        360,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: E Meaning:",
+      "y": " explain search modes.",
+      "tokens": [
+        412,
+        30563,
+        25,
+        412,
+        30563,
+        25
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: F Meaning:",
+      "y": " explain saved chats.",
+      "tokens": [
+        376,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: G Meaning:",
+      "y": " explain history then imports.",
+      "tokens": [
+        402,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: H Meaning:",
+      "y": " explain search then battery display.",
+      "tokens": [
+        367,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: I Meaning:",
+      "y": " reply without tools.",
+      "tokens": [
+        314,
+        1101,
+        407,
+        1654,
+        611,
+        314
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: J Meaning:",
+      "y": " ask for clarification.",
+      "tokens": [
+        449,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: K Meaning:",
+      "y": " decline unsupported operation.",
+      "tokens": [
+        509,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: L Meaning:",
+      "y": " read storage.",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "inverse",
+      "p": "Action: M Meaning:",
+      "y": " give search and import instructions.",
+      "tokens": [
+        337,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: A ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}}",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"readme.node\",\"params\":{}} Decision:",
+      "y": " A",
+      "tokens": [
+        1391,
+        1,
+        17752
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: B ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}}",
+      "tokens": [
+        1391,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.battery\",\"params\":{}} Decision:",
+      "y": " B",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "rpc",
+      "p": "Action: L ID: 24 JSON:",
+      "y": " {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}}",
+      "tokens": [
+        406,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "sol",
+      "p": "JSON: {\"jsonrpc\":\"2.0\",\"id\":24,\"method\":\"device.storage\",\"params\":{}} Decision:",
+      "y": " L",
+      "tokens": [
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "next",
+      "p": "User: Read charge then give directions. Result: charge 88. Decision:",
+      "y": " A",
+      "tokens": [
+        1100,
+        3877,
+        788
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "mixed",
+      "p": "User: Give charge and menu. Result: Node instructions. Decision:",
+      "y": " B",
+      "tokens": [
+        376,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: Where can I see my battery level? Decision:",
+      "y": " A",
+      "tokens": [
+        314,
+        460,
+        766
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining? Decision:",
+      "y": " B",
+      "tokens": [
+        314,
+        423,
+        546
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "milestone",
+      "p": "User: How much battery do you have remaining, and where can I see that information? Decision:",
+      "y": " C",
+      "tokens": [
+        314,
+        423,
+        645
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    }
+  ],
+  "dialogue-v61-pairs": [
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Phone charge 32 percent. User: Charge and screen? Assistant:",
+      "y": " Phone is at 32 percent. Open Node to see it.",
+      "tokens": [
+        23490,
+        318,
+        287,
+        19081,
+        13,
+        14484,
+        3877,
+        220,
+        18,
+        17,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Phone charge 32 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Phone is at 32 percent. Open Node to see it.",
+      "tokens": [
+        23490,
+        3877,
+        290,
+        3159,
+        30,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Tablet charge 32 percent. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 32 percent. Open Node to see it.",
+      "tokens": [
+        23490,
+        318,
+        287,
+        19081,
+        13,
+        42399,
+        3877,
+        220,
+        18,
+        17,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Tablet charge 32 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 32 percent. Open Node to see it.",
+      "tokens": [
+        23490,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Phone charge 86 percent. User: Charge and screen? Assistant:",
+      "y": " Phone is at 86 percent. Open Node to see it.",
+      "tokens": [
+        23490,
+        318,
+        287,
+        19081,
+        13,
+        14484,
+        3877,
+        220,
+        23,
+        21,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Phone charge 86 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Phone is at 86 percent. Open Node to see it.",
+      "tokens": [
+        23490,
+        3877,
+        290,
+        3159,
+        30,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Tablet charge 86 percent. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 86 percent. Open Node to see it.",
+      "tokens": [
+        23490,
+        318,
+        287,
+        19081,
+        13,
+        42399,
+        3877,
+        220,
+        23,
+        21,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Tablet charge 86 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 86 percent. Open Node to see it.",
+      "tokens": [
+        23490,
+        30,
+        23490,
+        30,
+        23490,
+        30,
+        23490,
+        30,
+        23490,
+        30,
+        23490,
+        30,
+        23490,
+        30,
+        23490,
+        30
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "paired",
+      "p": "Source: Open Library and tap Import. Hybrid uses keywords and meaning. User: Search then Import? Assistant:",
+      "y": " Hybrid uses keywords and meaning. Open Library and tap Import.",
+      "tokens": [
+        1675,
+        1330,
+        257,
+        3670,
+        290,
+        257,
+        3670,
+        3436,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "paired",
+      "p": "Source: Hybrid uses keywords and meaning. Open Library and tap Import. User: Import then Search? Assistant:",
+      "y": " Open Library and tap Import. Hybrid uses keywords and meaning.",
+      "tokens": [
+        17267,
+        788,
+        11140,
+        30,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    }
+  ],
+  "dialogue61": [
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Phone charge 32 percent. User: Charge and screen? Assistant:",
+      "y": " Phone is at 32 percent. Open Node to see it.",
+      "tokens": [
+        14484,
+        318,
+        379,
+        220,
+        18,
+        17,
+        1411,
+        13,
+        4946,
+        19081,
+        284,
+        766,
+        340,
+        13,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Phone charge 32 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Phone is at 32 percent. Open Node to see it.",
+      "tokens": [
+        14484,
+        318,
+        379,
+        220,
+        18,
+        17,
+        1411,
+        13,
+        4946,
+        19081,
+        284,
+        766,
+        340,
+        13,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Tablet charge 32 percent. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 32 percent. Open Node to see it.",
+      "tokens": [
+        42399,
+        318,
+        379,
+        220,
+        18,
+        17,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Tablet charge 32 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 32 percent. Open Node to see it.",
+      "tokens": [
+        42399,
+        318,
+        379,
+        220,
+        18,
+        17,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Phone charge 86 percent. User: Charge and screen? Assistant:",
+      "y": " Phone is at 86 percent. Open Node to see it.",
+      "tokens": [
+        14484,
+        318,
+        379,
+        220,
+        23,
+        21,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Phone charge 86 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Phone is at 86 percent. Open Node to see it.",
+      "tokens": [
+        14484,
+        318,
+        379,
+        220,
+        23,
+        21,
+        1411,
+        13,
+        4946,
+        19081,
+        284,
+        766,
+        340,
+        13,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Tablet charge 86 percent. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 86 percent. Open Node to see it.",
+      "tokens": [
+        42399,
+        318,
+        379,
+        220,
+        23,
+        21,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Tablet charge 86 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 86 percent. Open Node to see it.",
+      "tokens": [
+        42399,
+        318,
+        379,
+        220,
+        23,
+        21,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "paired",
+      "p": "Source: Open Library and tap Import. Hybrid uses keywords and meaning. User: Search then Import? Assistant:",
+      "y": " Hybrid uses keywords and meaning. Open Library and tap Import.",
+      "tokens": [
+        29481,
+        3544,
+        26286,
+        290,
+        3616,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "paired",
+      "p": "Source: Hybrid uses keywords and meaning. Open Library and tap Import. User: Import then Search? Assistant:",
+      "y": " Open Library and tap Import. Hybrid uses keywords and meaning.",
+      "tokens": [
+        17267,
+        788,
+        11140,
+        30,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    }
+  ],
+  "dialogue97": [
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Phone charge 32 percent. User: Charge and screen? Assistant:",
+      "y": " Phone is at 32 percent. Open Node to see it.",
+      "tokens": [
+        14484,
+        318,
+        379,
+        220,
+        18,
+        17,
+        1411,
+        13,
+        4946,
+        19081,
+        284,
+        766,
+        340,
+        13,
+        4946,
+        19081
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Phone charge 32 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Phone is at 32 percent. Open Node to see it.",
+      "tokens": [
+        14484,
+        318,
+        379,
+        220,
+        18,
+        17,
+        1411,
+        13,
+        4946,
+        19081,
+        284,
+        766,
+        340,
+        13,
+        4946,
+        19081
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Tablet charge 32 percent. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 32 percent. Open Node to see it.",
+      "tokens": [
+        42399,
+        318,
+        379,
+        220,
+        18,
+        17,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Tablet charge 32 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 32 percent. Open Node to see it.",
+      "tokens": [
+        42399,
+        318,
+        379,
+        220,
+        18,
+        17,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Phone charge 86 percent. User: Charge and screen? Assistant:",
+      "y": " Phone is at 86 percent. Open Node to see it.",
+      "tokens": [
+        14484,
+        318,
+        379,
+        220,
+        23,
+        21,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Phone charge 86 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Phone is at 86 percent. Open Node to see it.",
+      "tokens": [
+        14484,
+        318,
+        379,
+        220,
+        23,
+        21,
+        1411,
+        13,
+        4946,
+        19081,
+        284,
+        766,
+        340,
+        13,
+        50256
+      ],
+      "exact": true,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Battery is in Node. Tablet charge 86 percent. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 86 percent. Open Node to see it.",
+      "tokens": [
+        42399,
+        318,
+        379,
+        220,
+        23,
+        21,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "observation",
+      "p": "Source: Tablet charge 86 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      "y": " Tablet is at 86 percent. Open Node to see it.",
+      "tokens": [
+        42399,
+        318,
+        379,
+        220,
+        23,
+        21,
+        1411,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "paired",
+      "p": "Source: Open Library and tap Import. Hybrid uses keywords and meaning. User: Search then Import? Assistant:",
+      "y": " Hybrid uses keywords and meaning. Open Library and tap Import.",
+      "tokens": [
+        29481,
+        3544,
+        26286,
+        290,
+        3616,
+        13,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    },
+    {
+      "task": "paired",
+      "p": "Source: Hybrid uses keywords and meaning. Open Library and tap Import. User: Import then Search? Assistant:",
+      "y": " Open Library and tap Import. Hybrid uses keywords and meaning.",
+      "tokens": [
+        17267,
+        788,
+        11140,
+        30,
+        50256
+      ],
+      "exact": false,
+      "first": true,
+      "agreement": true
+    }
+  ]
+}

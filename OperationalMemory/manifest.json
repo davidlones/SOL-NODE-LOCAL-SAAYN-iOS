@@ -1,0 +1,23 @@
+{
+  "events": {
+    "sha256": "3e968f45089e9d1a73737e29feb7b955183e0ed2aada672f6686498b33348e11",
+    "splits": {
+      "train": 250,
+      "dev": 40,
+      "pair": 160,
+      "order": 80,
+      "triple": 240,
+      "rename": 80,
+      "opcode": 80
+    }
+  },
+  "dialogue": {
+    "sha256": "67328f4aeb01f276c0aac8922ed6643e13fd94b5d651de817a1ab0642ef345ce",
+    "splits": {
+      "train": 165,
+      "dev": 24,
+      "pair": 96,
+      "triple": 140
+    }
+  }
+}

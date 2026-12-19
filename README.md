@@ -1,10 +1,12 @@
 # SOL Node for iPhone
 
-Sol v6.1 · version 6.1, build 9 · iOS 17+ · SwiftUI, C and Accelerate
+Sol · v6.2, build 12 · iOS 17+ · SwiftUI, C and Accelerate
 
 This is the iPhone companion to [SOL Node for Android](https://github.com/davidlones/SOL-NODE-LOCAL-SAAYN). It runs a spreadsheet-derived GPT-2 model and searches notes locally. The development target is iPhone 15 Pro.
 
-**Source release.** This repository includes the app, inference engine, Xcode project, training recipes and tests. You need separately supplied model resources to run the app. No personal library, trained weights, signing identity or installable binary is included.
+See the [unified node report](Unified/README.md), [coverage matrix](Unified/Parity.md) and [Linux request](Unified/Linux-export.md).
+
+**Source checkout.** This repository includes the app, inference engine, Xcode project, training recipes and tests. The standard build requires separately supplied resources. Run bash Tools/device-only.sh to compile an isolated simulator build without models. No personal library, trained weights, signing identity or installable binary is included.
 
 ## Try the command parser
 
@@ -16,13 +18,15 @@ bash Tools/check-calls.sh
 
 ## Use Sol
 
+The top bar switches the next response between Sol v6.2, Sol v6.1, Original and Draft. Changing modes preserves the conversation, unsent text and pinned passage. Sol v6.1 restores the build 9 routing and guide excerpt strategy within the current app, using the same tuned weights and updated guide. Only v6.2 adds automatic device and guide rules. Explicit local device commands remain available across modes.
+
 - **Chat** keeps recent turns in the prompt. Tap a starter to edit it, then send. Reply details shows the serialized model input, source, function and stop reason. You can stop a generation or save a local snapshot.
 - **Library** combines keyword search with spreadsheet token embeddings. Switch to Semantic for vector search alone. Open a result to inspect its lines or pin a passage to a question.
 - **Node** shows device status and offers a next-token check with the original weights. Try `Hello` and expect token 11, a comma.
 
 | Example | What happens |
 | --- | --- |
-| `How do I save chats?` | With Auto search enabled, Sol v6.1 generates a local search call or up to two guide lookups before generation. |
+| `How do I save chats?` | Auto uses local guide evidence for this question. Explicit /ask and /readme still enter the established parser. |
 | `/ask(search=hybrid) What memory systems does Sol use?` | Request a library search. A manual pin takes priority. |
 | `/readme How do I import notes?` | Retrieve guide context and generate a reply. |
 | `/readme(cache_only=true)` | Return the entire authored guide without generation. |
@@ -52,7 +56,7 @@ The optional training scripts in Tools use an external SolSearch Python environm
 
 ## Privacy and license
 
-Bundled documents are readable inside a built app. Use synthetic notes for builds you share. Imports and saved conversations can contain sensitive text. Resetting imports leaves saved snapshots intact. No cloud inference is configured.
+Bundled documents are readable inside a built app. Use synthetic notes for builds you share. Imports and saved conversations can contain sensitive text. Resetting imports leaves saved snapshots intact. Cloud reasoning is an explicit, reviewed action. Live server behavior remains unverified. Active chat is persisted. Saved snapshots remain separate.
 
 Published under the [MIT License](LICENSE), matching the Android project. See [third-party notices](THIRD_PARTY_NOTICES.md) for provenance and resource scope.
 

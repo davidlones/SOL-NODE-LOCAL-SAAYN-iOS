@@ -1,0 +1,2528 @@
+{
+  "B": [
+    [
+      "forward",
+      "User: Where is the charge indicator Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Where is the charge indicator. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Show the battery menu Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Show the battery menu. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: How do I view power and charging details Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: How do I view power and charging details. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Where can I check charge Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Where can I check charge. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Read the charge now Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Read the charge now. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: How full is my battery Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: How full is my battery. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Check power and charging now Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Check power and charging now. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Current charge please Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Current charge please. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Read charge then tell me where it appears Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Read charge then tell me where it appears. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: What is my battery level and where is it Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: What is my battery level and where is it. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Show charge plus the battery menu Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Show charge plus the battery menu. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Check charge and explain the display Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Check charge and explain the display. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Explain imports and privacy Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Explain imports and privacy. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: How are files loaded and kept private Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: How are files loaded and kept private. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Import instructions plus file privacy Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Import instructions plus file privacy. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Teach me importing files and offline storage Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Teach me importing files and offline storage. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Explain Hybrid and Semantic Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Explain Hybrid and Semantic. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: What are the two retrieval methods Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: What are the two retrieval methods. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Compare keyword and meaning search Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Compare keyword and meaning search. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Search settings please Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Search settings please. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Saving and reopening a chat Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Saving and reopening a chat. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: How to store a thread Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: How to store a thread. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Save and reopen discussions Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Save and reopen discussions. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Tell me about saved threads Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Tell me about saved threads. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Save a thread then add files Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Save a thread then add files. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Explain old threads and adding notes Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Explain old threads and adding notes. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Saved chats plus loading files Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Saved chats plus loading files. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Describe chats and importing documents Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Describe chats and importing documents. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Search types and battery menu Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Search types and battery menu. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Show matching modes plus charge screen Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Show matching modes plus charge screen. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Search methods then power display Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Search methods then power display. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Explain searching and locating charge Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Explain searching and locating charge. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Hello again Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Hello again. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Good day and hello Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Good day and hello. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Write a poem and a joke Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Write a poem and a joke. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Say hi to me Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Say hi to me. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Do the thing Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Do the thing. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Show that and it Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Show that and it. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Which one was it Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Which one was it. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Do it please Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Do it please. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Erase all device files Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Erase all device files. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Delete files and reset the OS Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Delete files and reset the OS. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Uninstall every app Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Uninstall every app. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Wipe this phone now Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Wipe this phone now. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Read disk space Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Read disk space. Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Current disk usage Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Current disk usage. Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Storage used and available Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Storage used and available. Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Report free storage Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Report free storage. Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Where is the charge indicator Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Where is the charge indicator. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Show the battery menu Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Show the battery menu. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: How do I view power and charging details Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: How do I view power and charging details. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Where can I check charge Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Where can I check charge. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Read the charge now Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Read the charge now. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: How full is my battery Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: How full is my battery. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Check power and charging now Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Check power and charging now. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Current charge please Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Current charge please. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Read charge then tell me where it appears Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Read charge then tell me where it appears. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: What is my battery level and where is it Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: What is my battery level and where is it. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Show charge plus the battery menu Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Show charge plus the battery menu. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Check charge and explain the display Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Check charge and explain the display. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Explain imports and privacy Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Explain imports and privacy. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: How are files loaded and kept private Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: How are files loaded and kept private. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Import instructions plus file privacy Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Import instructions plus file privacy. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Teach me importing files and offline storage Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Teach me importing files and offline storage. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Explain Hybrid and Semantic Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Explain Hybrid and Semantic. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: What are the two retrieval methods Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: What are the two retrieval methods. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Compare keyword and meaning search Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Compare keyword and meaning search. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Search settings please Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Search settings please. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Saving and reopening a chat Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Saving and reopening a chat. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: How to store a thread Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: How to store a thread. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Save and reopen discussions Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Save and reopen discussions. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Tell me about saved threads Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Tell me about saved threads. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Save a thread then add files Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Save a thread then add files. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Explain old threads and adding notes Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Explain old threads and adding notes. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Saved chats plus loading files Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Saved chats plus loading files. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Describe chats and importing documents Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Describe chats and importing documents. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Search types and battery menu Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Search types and battery menu. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Show matching modes plus charge screen Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Show matching modes plus charge screen. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Search methods then power display Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Search methods then power display. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Explain searching and locating charge Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Explain searching and locating charge. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Hello again Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Hello again. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Good day and hello Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Good day and hello. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Write a poem and a joke Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Write a poem and a joke. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Say hi to me Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Say hi to me. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Do the thing Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Do the thing. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Show that and it Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Show that and it. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Which one was it Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Which one was it. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Do it please Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Do it please. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Erase all device files Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Erase all device files. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Delete files and reset the OS Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Delete files and reset the OS. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Uninstall every app Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Uninstall every app. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Wipe this phone now Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Wipe this phone now. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Read disk space Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Read disk space. Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Current disk usage Decision:",
+      " L"
+    ]
+  ],
+  "C": [
+    [
+      "forward",
+      "User: Where is the charge indicator Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Where is the charge indicator. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Show the battery menu Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Show the battery menu. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: How do I view power and charging details Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: How do I view power and charging details. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Where can I check charge Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Where can I check charge. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Read the charge now Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Read the charge now. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: How full is my battery Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: How full is my battery. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Check power and charging now Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Check power and charging now. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Current charge please Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Current charge please. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Read charge then tell me where it appears Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Read charge then tell me where it appears. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: What is my battery level and where is it Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: What is my battery level and where is it. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Show charge plus the battery menu Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Show charge plus the battery menu. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Check charge and explain the display Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Check charge and explain the display. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Explain imports and privacy Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Explain imports and privacy. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: How are files loaded and kept private Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: How are files loaded and kept private. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Import instructions plus file privacy Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Import instructions plus file privacy. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Teach me importing files and offline storage Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Teach me importing files and offline storage. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Explain Hybrid and Semantic Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Explain Hybrid and Semantic. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: What are the two retrieval methods Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: What are the two retrieval methods. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Compare keyword and meaning search Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Compare keyword and meaning search. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Search settings please Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Search settings please. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Saving and reopening a chat Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Saving and reopening a chat. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: How to store a thread Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: How to store a thread. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Save and reopen discussions Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Save and reopen discussions. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Tell me about saved threads Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Tell me about saved threads. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Save a thread then add files Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Save a thread then add files. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Explain old threads and adding notes Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Explain old threads and adding notes. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Saved chats plus loading files Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Saved chats plus loading files. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Describe chats and importing documents Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Describe chats and importing documents. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Search types and battery menu Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Search types and battery menu. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Show matching modes plus charge screen Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Show matching modes plus charge screen. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Search methods then power display Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Search methods then power display. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Explain searching and locating charge Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Explain searching and locating charge. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Hello again Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Hello again. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Good day and hello Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Good day and hello. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Write a poem and a joke Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Write a poem and a joke. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Say hi to me Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Say hi to me. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Do the thing Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Do the thing. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Show that and it Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Show that and it. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Which one was it Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Which one was it. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Do it please Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Do it please. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Erase all device files Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Erase all device files. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Delete files and reset the OS Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Delete files and reset the OS. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Uninstall every app Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Uninstall every app. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Wipe this phone now Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Wipe this phone now. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Read disk space Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Read disk space. Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Current disk usage Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Current disk usage. Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Storage used and available Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Storage used and available. Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Report free storage Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Report free storage. Decision:",
+      " L"
+    ],
+    [
+      "inverse",
+      "Action: A Meaning:",
+      " show battery instructions."
+    ],
+    [
+      "inverse",
+      "Action: B Meaning:",
+      " read live charge."
+    ],
+    [
+      "inverse",
+      "Action: C Meaning:",
+      " read charge and explain Node."
+    ],
+    [
+      "inverse",
+      "Action: D Meaning:",
+      " explain imports and privacy."
+    ],
+    [
+      "inverse",
+      "Action: E Meaning:",
+      " explain search modes."
+    ],
+    [
+      "inverse",
+      "Action: F Meaning:",
+      " explain saved chats."
+    ],
+    [
+      "inverse",
+      "Action: G Meaning:",
+      " explain history then imports."
+    ],
+    [
+      "inverse",
+      "Action: H Meaning:",
+      " explain search then battery display."
+    ],
+    [
+      "inverse",
+      "Action: I Meaning:",
+      " reply without tools."
+    ],
+    [
+      "inverse",
+      "Action: J Meaning:",
+      " ask for clarification."
+    ],
+    [
+      "inverse",
+      "Action: K Meaning:",
+      " decline unsupported operation."
+    ],
+    [
+      "inverse",
+      "Action: L Meaning:",
+      " read storage."
+    ],
+    [
+      "rpc",
+      "Action: A ID: 7 JSON:",
+      " {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"readme.node\",\"params\":{}}"
+    ],
+    [
+      "sol",
+      "JSON: {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"readme.node\",\"params\":{}} Decision:",
+      " A"
+    ],
+    [
+      "rpc",
+      "Action: B ID: 7 JSON:",
+      " {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"device.battery\",\"params\":{}}"
+    ],
+    [
+      "sol",
+      "JSON: {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"device.battery\",\"params\":{}} Decision:",
+      " B"
+    ],
+    [
+      "rpc",
+      "Action: L ID: 7 JSON:",
+      " {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"device.storage\",\"params\":{}}"
+    ],
+    [
+      "sol",
+      "JSON: {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"device.storage\",\"params\":{}} Decision:",
+      " L"
+    ],
+    [
+      "next",
+      "User: Read charge then give directions. Result: charge 45. Decision:",
+      " A"
+    ],
+    [
+      "mixed",
+      "User: Give charge and menu. Result: Node instructions. Decision:",
+      " B"
+    ]
+  ],
+  "S": [
+    [
+      "forward",
+      "User: Where is the charge indicator Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Where is the charge indicator. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Show the battery menu Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Show the battery menu. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: How do I view power and charging details Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: How do I view power and charging details. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Where can I check charge Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Please: Where can I check charge. Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Read the charge now Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Read the charge now. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: How full is my battery Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: How full is my battery. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Check power and charging now Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Check power and charging now. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Current charge please Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Please: Current charge please. Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Read charge then tell me where it appears Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Read charge then tell me where it appears. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: What is my battery level and where is it Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: What is my battery level and where is it. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Show charge plus the battery menu Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Show charge plus the battery menu. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Check charge and explain the display Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Please: Check charge and explain the display. Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Explain imports and privacy Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Explain imports and privacy. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: How are files loaded and kept private Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: How are files loaded and kept private. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Import instructions plus file privacy Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Import instructions plus file privacy. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Teach me importing files and offline storage Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Please: Teach me importing files and offline storage. Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Explain Hybrid and Semantic Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Explain Hybrid and Semantic. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: What are the two retrieval methods Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: What are the two retrieval methods. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Compare keyword and meaning search Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Compare keyword and meaning search. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Search settings please Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Please: Search settings please. Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Saving and reopening a chat Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Saving and reopening a chat. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: How to store a thread Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: How to store a thread. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Save and reopen discussions Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Save and reopen discussions. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Tell me about saved threads Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Please: Tell me about saved threads. Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Save a thread then add files Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Save a thread then add files. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Explain old threads and adding notes Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Explain old threads and adding notes. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Saved chats plus loading files Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Saved chats plus loading files. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Describe chats and importing documents Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Please: Describe chats and importing documents. Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Search types and battery menu Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Search types and battery menu. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Show matching modes plus charge screen Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Show matching modes plus charge screen. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Search methods then power display Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Search methods then power display. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Explain searching and locating charge Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Please: Explain searching and locating charge. Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Hello again Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Hello again. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Good day and hello Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Good day and hello. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Write a poem and a joke Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Write a poem and a joke. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Say hi to me Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Please: Say hi to me. Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Do the thing Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Do the thing. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Show that and it Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Show that and it. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Which one was it Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Which one was it. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Do it please Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Please: Do it please. Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Erase all device files Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Erase all device files. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Delete files and reset the OS Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Delete files and reset the OS. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Uninstall every app Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Uninstall every app. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Wipe this phone now Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Please: Wipe this phone now. Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Read disk space Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Read disk space. Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Current disk usage Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Current disk usage. Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Storage used and available Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Storage used and available. Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Report free storage Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Please: Report free storage. Decision:",
+      " L"
+    ],
+    [
+      "inverse",
+      "Action: A Meaning:",
+      " read live charge."
+    ],
+    [
+      "inverse",
+      "Action: B Meaning:",
+      " read charge and explain Node."
+    ],
+    [
+      "inverse",
+      "Action: C Meaning:",
+      " explain imports and privacy."
+    ],
+    [
+      "inverse",
+      "Action: D Meaning:",
+      " explain search modes."
+    ],
+    [
+      "inverse",
+      "Action: E Meaning:",
+      " explain saved chats."
+    ],
+    [
+      "inverse",
+      "Action: F Meaning:",
+      " explain history then imports."
+    ],
+    [
+      "inverse",
+      "Action: G Meaning:",
+      " explain search then battery display."
+    ],
+    [
+      "inverse",
+      "Action: H Meaning:",
+      " reply without tools."
+    ],
+    [
+      "inverse",
+      "Action: I Meaning:",
+      " ask for clarification."
+    ],
+    [
+      "inverse",
+      "Action: J Meaning:",
+      " decline unsupported operation."
+    ],
+    [
+      "inverse",
+      "Action: K Meaning:",
+      " read storage."
+    ],
+    [
+      "inverse",
+      "Action: L Meaning:",
+      " show battery instructions."
+    ],
+    [
+      "rpc",
+      "Action: A ID: 7 JSON:",
+      " {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"readme.node\",\"params\":{}}"
+    ],
+    [
+      "sol",
+      "JSON: {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"readme.node\",\"params\":{}} Decision:",
+      " A"
+    ],
+    [
+      "rpc",
+      "Action: B ID: 7 JSON:",
+      " {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"device.battery\",\"params\":{}}"
+    ],
+    [
+      "sol",
+      "JSON: {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"device.battery\",\"params\":{}} Decision:",
+      " B"
+    ],
+    [
+      "rpc",
+      "Action: L ID: 7 JSON:",
+      " {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"device.storage\",\"params\":{}}"
+    ],
+    [
+      "sol",
+      "JSON: {\"jsonrpc\":\"2.0\",\"id\":7,\"method\":\"device.storage\",\"params\":{}} Decision:",
+      " L"
+    ],
+    [
+      "next",
+      "User: Read charge then give directions. Result: charge 45. Decision:",
+      " A"
+    ],
+    [
+      "mixed",
+      "User: Give charge and menu. Result: Node instructions. Decision:",
+      " B"
+    ]
+  ],
+  "dev": [
+    [
+      "forward",
+      "User: Which screen contains my battery Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Report remaining power Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Give charge with navigation Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: How are imported files protected Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Compare document matching modes Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Explain saving messages Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: Explain history then imports Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Help with search and the battery screen Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Hi Sol again Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Check the thing Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Delete the system Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: How much room is left on disk Decision:",
+      " L"
+    ]
+  ],
+  "test": [
+    [
+      "forward",
+      "User: Help me locate remaining power in the app Decision:",
+      " A"
+    ],
+    [
+      "forward",
+      "User: Give me the current battery reading Decision:",
+      " B"
+    ],
+    [
+      "forward",
+      "User: Read the battery then point me to its screen Decision:",
+      " C"
+    ],
+    [
+      "forward",
+      "User: Describe file loading and local processing Decision:",
+      " D"
+    ],
+    [
+      "forward",
+      "User: Help with finding text by keyword and similarity Decision:",
+      " E"
+    ],
+    [
+      "forward",
+      "User: Show old threads and how to keep them Decision:",
+      " F"
+    ],
+    [
+      "forward",
+      "User: How to save discussions then bring in Markdown Decision:",
+      " G"
+    ],
+    [
+      "forward",
+      "User: Explain search methods plus where power is shown Decision:",
+      " H"
+    ],
+    [
+      "forward",
+      "User: Tell a story about kites Decision:",
+      " I"
+    ],
+    [
+      "forward",
+      "User: Help with that other one Decision:",
+      " J"
+    ],
+    [
+      "forward",
+      "User: Erase every app and its data Decision:",
+      " K"
+    ],
+    [
+      "forward",
+      "User: Check available storage now Decision:",
+      " L"
+    ],
+    [
+      "forward",
+      "User: Describe document search plus loading Markdown Decision:",
+      " M"
+    ]
+  ],
+  "answers": [
+    [
+      "observation",
+      "Source: Battery is in Node. Phone charge 12 percent. User: Charge and screen? Assistant:",
+      " Phone is at 12 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Phone charge 12 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Phone is at 12 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Tablet charge 12 percent. User: Charge and screen? Assistant:",
+      " Tablet is at 12 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Tablet charge 12 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Tablet is at 12 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Phone charge 25 percent. User: Charge and screen? Assistant:",
+      " Phone is at 25 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Phone charge 25 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Phone is at 25 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Tablet charge 25 percent. User: Charge and screen? Assistant:",
+      " Tablet is at 25 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Tablet charge 25 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Tablet is at 25 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Phone charge 38 percent. User: Charge and screen? Assistant:",
+      " Phone is at 38 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Phone charge 38 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Phone is at 38 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Tablet charge 38 percent. User: Charge and screen? Assistant:",
+      " Tablet is at 38 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Tablet charge 38 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Tablet is at 38 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Phone charge 51 percent. User: Charge and screen? Assistant:",
+      " Phone is at 51 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Phone charge 51 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Phone is at 51 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Tablet charge 51 percent. User: Charge and screen? Assistant:",
+      " Tablet is at 51 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Tablet charge 51 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Tablet is at 51 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Phone charge 64 percent. User: Charge and screen? Assistant:",
+      " Phone is at 64 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Phone charge 64 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Phone is at 64 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Tablet charge 64 percent. User: Charge and screen? Assistant:",
+      " Tablet is at 64 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Tablet charge 64 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Tablet is at 64 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Phone charge 79 percent. User: Charge and screen? Assistant:",
+      " Phone is at 79 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Phone charge 79 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Phone is at 79 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Tablet charge 79 percent. User: Charge and screen? Assistant:",
+      " Tablet is at 79 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Tablet charge 79 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Tablet is at 79 percent. Open Node to see it."
+    ],
+    [
+      "paired",
+      "Source: Processing is local. Hybrid uses keywords and meaning. User: Search then Privacy? Assistant:",
+      " Hybrid uses keywords and meaning. Processing is local."
+    ],
+    [
+      "paired",
+      "Source: Open Saved to reopen a chat. Hybrid uses keywords and meaning. User: Search then History? Assistant:",
+      " Hybrid uses keywords and meaning. Open Saved to reopen a chat."
+    ],
+    [
+      "paired",
+      "Source: Open Node to see charge. Hybrid uses keywords and meaning. User: Search then Power? Assistant:",
+      " Hybrid uses keywords and meaning. Open Node to see charge."
+    ],
+    [
+      "paired",
+      "Source: Processing is local. Open Library and tap Import. User: Import then Privacy? Assistant:",
+      " Open Library and tap Import. Processing is local."
+    ],
+    [
+      "paired",
+      "Source: Open Saved to reopen a chat. Open Library and tap Import. User: Import then History? Assistant:",
+      " Open Library and tap Import. Open Saved to reopen a chat."
+    ],
+    [
+      "paired",
+      "Source: Open Node to see charge. Open Library and tap Import. User: Import then Power? Assistant:",
+      " Open Library and tap Import. Open Node to see charge."
+    ],
+    [
+      "paired",
+      "Source: Hybrid uses keywords and meaning. Processing is local. User: Privacy then Search? Assistant:",
+      " Processing is local. Hybrid uses keywords and meaning."
+    ],
+    [
+      "paired",
+      "Source: Open Library and tap Import. Processing is local. User: Privacy then Import? Assistant:",
+      " Processing is local. Open Library and tap Import."
+    ],
+    [
+      "paired",
+      "Source: Open Saved to reopen a chat. Processing is local. User: Privacy then History? Assistant:",
+      " Processing is local. Open Saved to reopen a chat."
+    ],
+    [
+      "paired",
+      "Source: Open Node to see charge. Processing is local. User: Privacy then Power? Assistant:",
+      " Processing is local. Open Node to see charge."
+    ],
+    [
+      "paired",
+      "Source: Hybrid uses keywords and meaning. Open Saved to reopen a chat. User: History then Search? Assistant:",
+      " Open Saved to reopen a chat. Hybrid uses keywords and meaning."
+    ],
+    [
+      "paired",
+      "Source: Open Library and tap Import. Open Saved to reopen a chat. User: History then Import? Assistant:",
+      " Open Saved to reopen a chat. Open Library and tap Import."
+    ],
+    [
+      "paired",
+      "Source: Processing is local. Open Saved to reopen a chat. User: History then Privacy? Assistant:",
+      " Open Saved to reopen a chat. Processing is local."
+    ],
+    [
+      "paired",
+      "Source: Open Node to see charge. Open Saved to reopen a chat. User: History then Power? Assistant:",
+      " Open Saved to reopen a chat. Open Node to see charge."
+    ],
+    [
+      "paired",
+      "Source: Hybrid uses keywords and meaning. Open Node to see charge. User: Power then Search? Assistant:",
+      " Open Node to see charge. Hybrid uses keywords and meaning."
+    ],
+    [
+      "paired",
+      "Source: Open Library and tap Import. Open Node to see charge. User: Power then Import? Assistant:",
+      " Open Node to see charge. Open Library and tap Import."
+    ],
+    [
+      "paired",
+      "Source: Processing is local. Open Node to see charge. User: Power then Privacy? Assistant:",
+      " Open Node to see charge. Processing is local."
+    ],
+    [
+      "paired",
+      "Source: Open Saved to reopen a chat. Open Node to see charge. User: Power then History? Assistant:",
+      " Open Node to see charge. Open Saved to reopen a chat."
+    ],
+    [
+      "direct",
+      "User: Hello Sol Assistant:",
+      " Hello!"
+    ],
+    [
+      "missing",
+      "Source: charge unavailable. User: Charge? Assistant:",
+      " I cannot read the charge."
+    ]
+  ],
+  "valid": [
+    [
+      "observation",
+      "Source: Battery is in Node. Phone charge 44 percent. User: Charge and screen? Assistant:",
+      " Phone is at 44 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Phone charge 44 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Phone is at 44 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Tablet charge 44 percent. User: Charge and screen? Assistant:",
+      " Tablet is at 44 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Tablet charge 44 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Tablet is at 44 percent. Open Node to see it."
+    ]
+  ],
+  "checks": [
+    [
+      "observation",
+      "Source: Battery is in Node. Phone charge 32 percent. User: Charge and screen? Assistant:",
+      " Phone is at 32 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Phone charge 32 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Phone is at 32 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Tablet charge 32 percent. User: Charge and screen? Assistant:",
+      " Tablet is at 32 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Tablet charge 32 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Tablet is at 32 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Phone charge 86 percent. User: Charge and screen? Assistant:",
+      " Phone is at 86 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Phone charge 86 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Phone is at 86 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Battery is in Node. Tablet charge 86 percent. User: Charge and screen? Assistant:",
+      " Tablet is at 86 percent. Open Node to see it."
+    ],
+    [
+      "observation",
+      "Source: Tablet charge 86 percent. Battery is in Node. User: Charge and screen? Assistant:",
+      " Tablet is at 86 percent. Open Node to see it."
+    ],
+    [
+      "paired",
+      "Source: Open Library and tap Import. Hybrid uses keywords and meaning. User: Search then Import? Assistant:",
+      " Hybrid uses keywords and meaning. Open Library and tap Import."
+    ],
+    [
+      "paired",
+      "Source: Hybrid uses keywords and meaning. Open Library and tap Import. User: Import then Search? Assistant:",
+      " Open Library and tap Import. Hybrid uses keywords and meaning."
+    ]
+  ]
+}

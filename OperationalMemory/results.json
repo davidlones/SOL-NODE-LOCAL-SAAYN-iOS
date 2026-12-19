@@ -1,0 +1,1078 @@
+{
+  "next": {
+    "history61": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 124,
+          "sol": 54,
+          "complete": 40,
+          "premature": 9,
+          "overrun": 35,
+          "wire": 70
+        },
+        "dev": {
+          "total": 40,
+          "hits": 15,
+          "sol": 6,
+          "complete": 4,
+          "premature": 11,
+          "overrun": 0,
+          "wire": 9
+        },
+        "pair": {
+          "total": 160,
+          "hits": 67,
+          "sol": 31,
+          "complete": 16,
+          "premature": 17,
+          "overrun": 13,
+          "wire": 36
+        },
+        "rename": {
+          "total": 80,
+          "hits": 35,
+          "wire": 35,
+          "complete": 8,
+          "premature": 3,
+          "overrun": 7
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 39,
+          "wire": 39,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 33,
+          "sol": 12,
+          "complete": 20,
+          "premature": 6,
+          "overrun": 19,
+          "wire": 21
+        },
+        "triple": {
+          "total": 240,
+          "hits": 82,
+          "sol": 35,
+          "complete": 20,
+          "premature": 25,
+          "overrun": 15,
+          "wire": 47
+        }
+      },
+      "selected": 28,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "6fe0ab8e2ae52cd5ac86ee8afe1f2c70646e5233e1ca1e09e5fdb8fce8af68a9"
+    },
+    "long-history61": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 142,
+          "sol": 67,
+          "complete": 40,
+          "premature": 4,
+          "overrun": 29,
+          "wire": 75
+        },
+        "dev": {
+          "total": 40,
+          "hits": 15,
+          "sol": 7,
+          "complete": 4,
+          "premature": 8,
+          "overrun": 0,
+          "wire": 8
+        },
+        "pair": {
+          "total": 160,
+          "hits": 72,
+          "sol": 31,
+          "complete": 16,
+          "premature": 28,
+          "overrun": 8,
+          "wire": 41
+        },
+        "rename": {
+          "total": 80,
+          "hits": 32,
+          "wire": 32,
+          "complete": 8,
+          "premature": 5,
+          "overrun": 7
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 38,
+          "wire": 38,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 31,
+          "sol": 11,
+          "complete": 20,
+          "premature": 4,
+          "overrun": 19,
+          "wire": 20
+        },
+        "triple": {
+          "total": 240,
+          "hits": 84,
+          "sol": 35,
+          "complete": 20,
+          "premature": 18,
+          "overrun": 16,
+          "wire": 49
+        }
+      },
+      "selected": 48,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "9d8df2554d6476bdcb8f5693ae88fd242d6f1f39454242bf6ea645f8dacd4c82"
+    },
+    "slot-history61": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 226,
+          "sol": 115,
+          "complete": 40,
+          "premature": 0,
+          "overrun": 17,
+          "wire": 111
+        },
+        "dev": {
+          "total": 40,
+          "hits": 38,
+          "sol": 18,
+          "complete": 4,
+          "premature": 0,
+          "overrun": 1,
+          "wire": 20
+        },
+        "pair": {
+          "total": 160,
+          "hits": 123,
+          "sol": 60,
+          "complete": 16,
+          "premature": 2,
+          "overrun": 10,
+          "wire": 63
+        },
+        "rename": {
+          "total": 80,
+          "hits": 58,
+          "wire": 58,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 38,
+          "wire": 38,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 55,
+          "sol": 30,
+          "complete": 20,
+          "premature": 2,
+          "overrun": 18,
+          "wire": 25
+        },
+        "triple": {
+          "total": 240,
+          "hits": 154,
+          "sol": 77,
+          "complete": 20,
+          "premature": 0,
+          "overrun": 20,
+          "wire": 77
+        }
+      },
+      "selected": 105,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "306d65671e80b07b720bb7c430a15589043b417db097b5bed244ff6d3d882af2"
+    },
+    "state61": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 165,
+          "sol": 99,
+          "complete": 40,
+          "premature": 6,
+          "overrun": 29,
+          "wire": 66
+        },
+        "dev": {
+          "total": 40,
+          "hits": 17,
+          "sol": 10,
+          "complete": 4,
+          "premature": 10,
+          "overrun": 1,
+          "wire": 7
+        },
+        "pair": {
+          "total": 160,
+          "hits": 67,
+          "sol": 41,
+          "complete": 16,
+          "premature": 30,
+          "overrun": 12,
+          "wire": 26
+        },
+        "rename": {
+          "total": 80,
+          "hits": 28,
+          "wire": 28,
+          "complete": 8,
+          "premature": 4,
+          "overrun": 6
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 28,
+          "wire": 28,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 44,
+          "sol": 26,
+          "complete": 20,
+          "premature": 3,
+          "overrun": 19,
+          "wire": 18
+        },
+        "triple": {
+          "total": 240,
+          "hits": 78,
+          "sol": 46,
+          "complete": 20,
+          "premature": 39,
+          "overrun": 17,
+          "wire": 32
+        }
+      },
+      "selected": 28,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "7d00dc0915a64041102f5658482b3e3e06ba6dec6625cd77a2ee09dcfc36a983"
+    },
+    "long-state61": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 182,
+          "sol": 115,
+          "complete": 40,
+          "premature": 2,
+          "overrun": 26,
+          "wire": 67
+        },
+        "dev": {
+          "total": 40,
+          "hits": 15,
+          "sol": 8,
+          "complete": 4,
+          "premature": 12,
+          "overrun": 1,
+          "wire": 7
+        },
+        "pair": {
+          "total": 160,
+          "hits": 68,
+          "sol": 42,
+          "complete": 16,
+          "premature": 34,
+          "overrun": 11,
+          "wire": 26
+        },
+        "rename": {
+          "total": 80,
+          "hits": 28,
+          "wire": 28,
+          "complete": 8,
+          "premature": 4,
+          "overrun": 6
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 28,
+          "wire": 28,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 49,
+          "sol": 30,
+          "complete": 20,
+          "premature": 1,
+          "overrun": 18,
+          "wire": 19
+        },
+        "triple": {
+          "total": 240,
+          "hits": 78,
+          "sol": 46,
+          "complete": 20,
+          "premature": 38,
+          "overrun": 17,
+          "wire": 32
+        }
+      },
+      "selected": 19,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "64d55705806133d6f7b4947d2479422feaa998e303b185d7e8d9e751a4f07978"
+    },
+    "slot-state61": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 246,
+          "sol": 125,
+          "complete": 40,
+          "premature": 0,
+          "overrun": 2,
+          "wire": 121
+        },
+        "dev": {
+          "total": 40,
+          "hits": 35,
+          "sol": 19,
+          "complete": 4,
+          "premature": 4,
+          "overrun": 1,
+          "wire": 16
+        },
+        "pair": {
+          "total": 160,
+          "hits": 136,
+          "sol": 69,
+          "complete": 16,
+          "premature": 0,
+          "overrun": 4,
+          "wire": 67
+        },
+        "rename": {
+          "total": 80,
+          "hits": 56,
+          "wire": 56,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 56,
+          "wire": 56,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 77,
+          "sol": 40,
+          "complete": 20,
+          "premature": 0,
+          "overrun": 2,
+          "wire": 37
+        },
+        "triple": {
+          "total": 240,
+          "hits": 181,
+          "sol": 87,
+          "complete": 20,
+          "premature": 8,
+          "overrun": 8,
+          "wire": 94
+        }
+      },
+      "selected": 71,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "3e2559e8e4b1a9a8adc0cac1499cf7cc8441539b719cfc8d8c5d701692a1ac3c"
+    },
+    "history97": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 119,
+          "sol": 54,
+          "complete": 40,
+          "premature": 9,
+          "overrun": 38,
+          "wire": 65
+        },
+        "dev": {
+          "total": 40,
+          "hits": 16,
+          "sol": 6,
+          "complete": 4,
+          "premature": 9,
+          "overrun": 0,
+          "wire": 10
+        },
+        "pair": {
+          "total": 160,
+          "hits": 66,
+          "sol": 30,
+          "complete": 16,
+          "premature": 17,
+          "overrun": 14,
+          "wire": 36
+        },
+        "rename": {
+          "total": 80,
+          "hits": 34,
+          "wire": 34,
+          "complete": 8,
+          "premature": 3,
+          "overrun": 8
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 40,
+          "wire": 40,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 32,
+          "sol": 12,
+          "complete": 20,
+          "premature": 6,
+          "overrun": 20,
+          "wire": 20
+        },
+        "triple": {
+          "total": 240,
+          "hits": 86,
+          "sol": 37,
+          "complete": 20,
+          "premature": 22,
+          "overrun": 15,
+          "wire": 49
+        }
+      },
+      "selected": 26,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "1a363b4d1ae4252dca1a53d10d626607b70db7a67245f1fb7dde8e63cad0b3d5"
+    },
+    "long-history97": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 136,
+          "sol": 62,
+          "complete": 40,
+          "premature": 5,
+          "overrun": 31,
+          "wire": 74
+        },
+        "dev": {
+          "total": 40,
+          "hits": 15,
+          "sol": 7,
+          "complete": 4,
+          "premature": 10,
+          "overrun": 0,
+          "wire": 8
+        },
+        "pair": {
+          "total": 160,
+          "hits": 75,
+          "sol": 33,
+          "complete": 16,
+          "premature": 22,
+          "overrun": 8,
+          "wire": 42
+        },
+        "rename": {
+          "total": 80,
+          "hits": 31,
+          "wire": 31,
+          "complete": 8,
+          "premature": 6,
+          "overrun": 7
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 37,
+          "wire": 37,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 32,
+          "sol": 13,
+          "complete": 20,
+          "premature": 3,
+          "overrun": 19,
+          "wire": 19
+        },
+        "triple": {
+          "total": 240,
+          "hits": 83,
+          "sol": 33,
+          "complete": 20,
+          "premature": 18,
+          "overrun": 16,
+          "wire": 50
+        }
+      },
+      "selected": 51,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "98e253b005726b57955bed71a293a4907ab2ef06c50da4716fa8fb0e8f9ed2b9"
+    },
+    "slot-history97": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 238,
+          "sol": 124,
+          "complete": 40,
+          "premature": 0,
+          "overrun": 6,
+          "wire": 114
+        },
+        "dev": {
+          "total": 40,
+          "hits": 37,
+          "sol": 17,
+          "complete": 4,
+          "premature": 1,
+          "overrun": 1,
+          "wire": 20
+        },
+        "pair": {
+          "total": 160,
+          "hits": 126,
+          "sol": 62,
+          "complete": 16,
+          "premature": 4,
+          "overrun": 7,
+          "wire": 64
+        },
+        "rename": {
+          "total": 80,
+          "hits": 57,
+          "wire": 57,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 40,
+          "wire": 40,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 55,
+          "sol": 27,
+          "complete": 20,
+          "premature": 4,
+          "overrun": 15,
+          "wire": 28
+        },
+        "triple": {
+          "total": 240,
+          "hits": 157,
+          "sol": 77,
+          "complete": 20,
+          "premature": 0,
+          "overrun": 17,
+          "wire": 80
+        }
+      },
+      "selected": 108,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "98d59a5dcc2d918ac79498f7a177eca1d5d6b94109c1976d601a2dc57b87de6c"
+    },
+    "state97": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 155,
+          "sol": 91,
+          "complete": 40,
+          "premature": 6,
+          "overrun": 31,
+          "wire": 64
+        },
+        "dev": {
+          "total": 40,
+          "hits": 16,
+          "sol": 10,
+          "complete": 4,
+          "premature": 10,
+          "overrun": 2,
+          "wire": 6
+        },
+        "pair": {
+          "total": 160,
+          "hits": 68,
+          "sol": 42,
+          "complete": 16,
+          "premature": 28,
+          "overrun": 13,
+          "wire": 26
+        },
+        "rename": {
+          "total": 80,
+          "hits": 28,
+          "wire": 28,
+          "complete": 8,
+          "premature": 6,
+          "overrun": 6
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 28,
+          "wire": 28,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 41,
+          "sol": 24,
+          "complete": 20,
+          "premature": 3,
+          "overrun": 19,
+          "wire": 17
+        },
+        "triple": {
+          "total": 240,
+          "hits": 78,
+          "sol": 48,
+          "complete": 20,
+          "premature": 38,
+          "overrun": 18,
+          "wire": 30
+        }
+      },
+      "selected": 26,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "7b9c4c8fed524e43e8fe7c53b6d3b6320015a1180ee62a942eeba97a7e5e2bd1"
+    },
+    "long-state97": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 186,
+          "sol": 115,
+          "complete": 40,
+          "premature": 0,
+          "overrun": 26,
+          "wire": 71
+        },
+        "dev": {
+          "total": 40,
+          "hits": 15,
+          "sol": 8,
+          "complete": 4,
+          "premature": 12,
+          "overrun": 0,
+          "wire": 7
+        },
+        "pair": {
+          "total": 160,
+          "hits": 74,
+          "sol": 46,
+          "complete": 16,
+          "premature": 36,
+          "overrun": 10,
+          "wire": 28
+        },
+        "rename": {
+          "total": 80,
+          "hits": 30,
+          "wire": 30,
+          "complete": 8,
+          "premature": 2,
+          "overrun": 6
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 30,
+          "wire": 30,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 51,
+          "sol": 30,
+          "complete": 20,
+          "premature": 0,
+          "overrun": 18,
+          "wire": 21
+        },
+        "triple": {
+          "total": 240,
+          "hits": 78,
+          "sol": 40,
+          "complete": 20,
+          "premature": 20,
+          "overrun": 16,
+          "wire": 38
+        }
+      },
+      "selected": 28,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "83a5f03abe5f1d948a4b80a2271d099d8775354837ba711a9034ddca7be11fe2"
+    },
+    "slot-state97": {
+      "scores": {
+        "train": {
+          "total": 250,
+          "hits": 247,
+          "sol": 125,
+          "complete": 40,
+          "premature": 0,
+          "overrun": 1,
+          "wire": 122
+        },
+        "dev": {
+          "total": 40,
+          "hits": 35,
+          "sol": 19,
+          "complete": 4,
+          "premature": 4,
+          "overrun": 1,
+          "wire": 16
+        },
+        "pair": {
+          "total": 160,
+          "hits": 137,
+          "sol": 69,
+          "complete": 16,
+          "premature": 2,
+          "overrun": 3,
+          "wire": 68
+        },
+        "rename": {
+          "total": 80,
+          "hits": 56,
+          "wire": 56,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "opcode": {
+          "total": 80,
+          "hits": 60,
+          "wire": 60,
+          "complete": 8,
+          "premature": 0,
+          "overrun": 8
+        },
+        "order": {
+          "total": 80,
+          "hits": 78,
+          "sol": 40,
+          "complete": 20,
+          "premature": 0,
+          "overrun": 1,
+          "wire": 38
+        },
+        "triple": {
+          "total": 240,
+          "hits": 184,
+          "sol": 88,
+          "complete": 20,
+          "premature": 13,
+          "overrun": 5,
+          "wire": 96
+        }
+      },
+      "selected": 78,
+      "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+      "weights": "dd9174c1e33dc9683f7ff74986b136a8cc3cc6f0f001d046b6666ff9094fb512"
+    }
+  },
+  "closed_loop": {
+    "dialogue": {
+      "n": 24,
+      "exact": 6
+    },
+    "long-history61/pair": {
+      "repeat": 15,
+      "invalid": 1
+    },
+    "long-history61/triple": {
+      "repeat": 19,
+      "invalid": 1
+    },
+    "long-history61/rename": {
+      "repeat": 3,
+      "invalid": 5
+    },
+    "long-history61/opcode": {
+      "repeat": 6,
+      "invalid": 2
+    },
+    "long-state61/pair": {
+      "early": 5,
+      "repeat": 9,
+      "ordered": 1,
+      "invalid": 1
+    },
+    "long-state61/triple": {
+      "early": 5,
+      "invalid": 3,
+      "repeat": 12
+    },
+    "long-state61/rename": {
+      "repeat": 3,
+      "invalid": 5
+    },
+    "long-state61/opcode": {
+      "repeat": 7,
+      "invalid": 1
+    },
+    "long-history97/pair": {
+      "repeat": 15,
+      "invalid": 1
+    },
+    "long-history97/triple": {
+      "repeat": 19,
+      "invalid": 1
+    },
+    "long-history97/rename": {
+      "repeat": 3,
+      "invalid": 5
+    },
+    "long-history97/opcode": {
+      "repeat": 7,
+      "invalid": 1
+    },
+    "long-state97/pair": {
+      "early": 5,
+      "repeat": 9,
+      "ordered": 1,
+      "invalid": 1
+    },
+    "long-state97/triple": {
+      "early": 3,
+      "invalid": 2,
+      "repeat": 15
+    },
+    "long-state97/rename": {
+      "repeat": 4,
+      "invalid": 4
+    },
+    "long-state97/opcode": {
+      "repeat": 7,
+      "invalid": 1
+    },
+    "slot-history61/pair": {
+      "repeat": 16
+    },
+    "slot-history61/triple": {
+      "repeat": 20
+    },
+    "slot-history61/rename": {
+      "repeat": 8
+    },
+    "slot-history61/opcode": {
+      "repeat": 8
+    },
+    "slot-state61/pair": {
+      "ordered": 12,
+      "repeat": 4
+    },
+    "slot-state61/triple": {
+      "repeat": 17,
+      "early": 3
+    },
+    "slot-state61/rename": {
+      "repeat": 8
+    },
+    "slot-state61/opcode": {
+      "repeat": 8
+    },
+    "slot-history97/pair": {
+      "repeat": 14,
+      "ordered": 2
+    },
+    "slot-history97/triple": {
+      "repeat": 20
+    },
+    "slot-history97/rename": {
+      "repeat": 8
+    },
+    "slot-history97/opcode": {
+      "repeat": 8
+    },
+    "slot-state97/pair": {
+      "ordered": 13,
+      "repeat": 3
+    },
+    "slot-state97/triple": {
+      "repeat": 16,
+      "early": 4
+    },
+    "slot-state97/rename": {
+      "repeat": 8
+    },
+    "slot-state97/opcode": {
+      "repeat": 8
+    }
+  },
+  "dialogue": {
+    "dialogue-base": {
+      "train": {
+        "n": 165,
+        "exact": 0
+      },
+      "train/pending": {
+        "n": 80,
+        "exact": 0
+      },
+      "train/fact": {
+        "n": 85,
+        "exact": 0
+      },
+      "dev": {
+        "n": 24,
+        "exact": 0
+      },
+      "dev/pending": {
+        "n": 12,
+        "exact": 0
+      },
+      "dev/fact": {
+        "n": 12,
+        "exact": 0
+      },
+      "pair": {
+        "n": 96,
+        "exact": 0,
+        "flips": [
+          0,
+          8
+        ]
+      },
+      "pair/pending": {
+        "n": 48,
+        "exact": 0
+      },
+      "pair/fact": {
+        "n": 48,
+        "exact": 0
+      },
+      "triple": {
+        "n": 140,
+        "exact": 0,
+        "flips": [
+          0,
+          10
+        ]
+      },
+      "triple/pending": {
+        "n": 80,
+        "exact": 0
+      },
+      "triple/fact": {
+        "n": 60,
+        "exact": 0
+      }
+    },
+    "dialogue-dialogue61": {
+      "train": {
+        "n": 165,
+        "exact": 56
+      },
+      "train/pending": {
+        "n": 80,
+        "exact": 15
+      },
+      "train/fact": {
+        "n": 85,
+        "exact": 41
+      },
+      "dev": {
+        "n": 24,
+        "exact": 4
+      },
+      "dev/pending": {
+        "n": 12,
+        "exact": 2
+      },
+      "dev/fact": {
+        "n": 12,
+        "exact": 2
+      },
+      "pair": {
+        "n": 96,
+        "exact": 26,
+        "flips": [
+          7,
+          8
+        ]
+      },
+      "pair/pending": {
+        "n": 48,
+        "exact": 6
+      },
+      "pair/fact": {
+        "n": 48,
+        "exact": 20
+      },
+      "triple": {
+        "n": 140,
+        "exact": 31,
+        "flips": [
+          9,
+          10
+        ]
+      },
+      "triple/pending": {
+        "n": 80,
+        "exact": 5
+      },
+      "triple/fact": {
+        "n": 60,
+        "exact": 26
+      }
+    }
+  },
+  "parity": {
+    "dialogue": 24,
+    "long-history61": 14,
+    "long-state61": 16,
+    "long-history97": 15,
+    "long-state97": 16,
+    "slot-history61": 22,
+    "slot-state61": 24,
+    "slot-history97": 23,
+    "slot-state97": 24
+  }
+}

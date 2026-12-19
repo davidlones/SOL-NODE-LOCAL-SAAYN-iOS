@@ -1,0 +1,406 @@
+{
+  "arms": {
+    "functions-v61": {
+      "comparisons": 37,
+      "tasks": {
+        "forward": [
+          0,
+          13
+        ],
+        "inverse": [
+          0,
+          13
+        ],
+        "milestone": [
+          0,
+          3
+        ],
+        "mixed": [
+          0,
+          1
+        ],
+        "next": [
+          0,
+          1
+        ],
+        "rpc": [
+          0,
+          3
+        ],
+        "sol": [
+          0,
+          3
+        ]
+      },
+      "correct_actions": []
+    },
+    "B61": {
+      "comparisons": 37,
+      "tasks": {
+        "forward": [
+          1,
+          13
+        ],
+        "inverse": [
+          0,
+          13
+        ],
+        "milestone": [
+          0,
+          3
+        ],
+        "mixed": [
+          0,
+          1
+        ],
+        "next": [
+          0,
+          1
+        ],
+        "rpc": [
+          0,
+          3
+        ],
+        "sol": [
+          0,
+          3
+        ]
+      },
+      "correct_actions": [
+        "B"
+      ],
+      "training": {
+        "seed": 61,
+        "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+        "targets": 374,
+        "steps": 72,
+        "best_epoch": 12,
+        "time": 3.0349187499959953,
+        "rss": 751501312
+      },
+      "sha256": "056fbbbe23b5b1919f6fa0010a7e6f0e487a488d622ee1a24c15235bfcbb4c25"
+    },
+    "B97": {
+      "comparisons": 37,
+      "tasks": {
+        "forward": [
+          1,
+          13
+        ],
+        "inverse": [
+          0,
+          13
+        ],
+        "milestone": [
+          0,
+          3
+        ],
+        "mixed": [
+          0,
+          1
+        ],
+        "next": [
+          0,
+          1
+        ],
+        "rpc": [
+          0,
+          3
+        ],
+        "sol": [
+          0,
+          3
+        ]
+      },
+      "correct_actions": [
+        "B"
+      ],
+      "training": {
+        "seed": 97,
+        "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+        "targets": 374,
+        "steps": 72,
+        "best_epoch": 12,
+        "time": 3.0001432499848306,
+        "rss": 752091136
+      },
+      "sha256": "468fedd4d49b8ded4dde309b8cb3c1a5d21e70951118087aab562ea8658ccce9"
+    },
+    "C61": {
+      "comparisons": 37,
+      "tasks": {
+        "forward": [
+          2,
+          13
+        ],
+        "inverse": [
+          0,
+          13
+        ],
+        "milestone": [
+          0,
+          3
+        ],
+        "mixed": [
+          0,
+          1
+        ],
+        "next": [
+          0,
+          1
+        ],
+        "rpc": [
+          0,
+          3
+        ],
+        "sol": [
+          0,
+          3
+        ]
+      },
+      "correct_actions": [
+        "B",
+        "L"
+      ],
+      "training": {
+        "seed": 61,
+        "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+        "targets": 374,
+        "steps": 72,
+        "best_epoch": 12,
+        "time": 2.975378124974668,
+        "rss": 753057792
+      },
+      "sha256": "5978027c6043f47bdc0a616ba4133139686d4786ccc4c76209e6402302346604"
+    },
+    "C97": {
+      "comparisons": 37,
+      "tasks": {
+        "forward": [
+          2,
+          13
+        ],
+        "inverse": [
+          0,
+          13
+        ],
+        "milestone": [
+          0,
+          3
+        ],
+        "mixed": [
+          0,
+          1
+        ],
+        "next": [
+          0,
+          1
+        ],
+        "rpc": [
+          0,
+          3
+        ],
+        "sol": [
+          0,
+          3
+        ]
+      },
+      "correct_actions": [
+        "B",
+        "L"
+      ],
+      "training": {
+        "seed": 97,
+        "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+        "targets": 374,
+        "steps": 72,
+        "best_epoch": 12,
+        "time": 2.966782166971825,
+        "rss": 753057792
+      },
+      "sha256": "dd63f97cb3369e323eb660704141838caf5e8b1a993883c5f0ffbfe7912522dc"
+    },
+    "S61": {
+      "comparisons": 37,
+      "tasks": {
+        "forward": [
+          2,
+          13
+        ],
+        "inverse": [
+          0,
+          13
+        ],
+        "milestone": [
+          0,
+          3
+        ],
+        "mixed": [
+          0,
+          1
+        ],
+        "next": [
+          0,
+          1
+        ],
+        "rpc": [
+          0,
+          3
+        ],
+        "sol": [
+          0,
+          3
+        ]
+      },
+      "correct_actions": [
+        "B",
+        "L"
+      ],
+      "training": {
+        "seed": 61,
+        "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+        "targets": 374,
+        "steps": 72,
+        "best_epoch": 12,
+        "time": 2.979228999989573,
+        "rss": 753057792
+      },
+      "sha256": "2f5027c4dc37f90a3c442e2750f799a67aaaf5da53171bf616f35969bed6542f"
+    },
+    "S97": {
+      "comparisons": 37,
+      "tasks": {
+        "forward": [
+          2,
+          13
+        ],
+        "inverse": [
+          0,
+          13
+        ],
+        "milestone": [
+          0,
+          3
+        ],
+        "mixed": [
+          0,
+          1
+        ],
+        "next": [
+          0,
+          1
+        ],
+        "rpc": [
+          0,
+          3
+        ],
+        "sol": [
+          0,
+          3
+        ]
+      },
+      "correct_actions": [
+        "B",
+        "L"
+      ],
+      "training": {
+        "seed": 97,
+        "parent": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+        "targets": 374,
+        "steps": 72,
+        "best_epoch": 12,
+        "time": 2.964320833038073,
+        "rss": 753057792
+      },
+      "sha256": "1ba82aae8e378301c81a4735fd25cba48cf44f5dea2fca908b1b3fc07c94e6c5"
+    },
+    "dialogue-v61-pairs": {
+      "comparisons": 10,
+      "tasks": {
+        "observation": [
+          0,
+          8
+        ],
+        "paired": [
+          0,
+          2
+        ]
+      },
+      "correct_actions": []
+    },
+    "dialogue61": {
+      "comparisons": 10,
+      "tasks": {
+        "observation": [
+          3,
+          8
+        ],
+        "paired": [
+          0,
+          2
+        ]
+      },
+      "correct_actions": [],
+      "training": {
+        "seed": 61,
+        "parent": "2636aea760291567db56b37a89a2bcee7e8807d7684feaefae6ddc77c783e8b5",
+        "targets": 604,
+        "steps": 120,
+        "best_epoch": 12,
+        "time": 5.4095601250301115,
+        "rss": 774078464
+      },
+      "sha256": "edb0f51351228c8f9f5030a94d327355e5d16273bba27f9759df7b0e4ae96599"
+    },
+    "dialogue97": {
+      "comparisons": 10,
+      "tasks": {
+        "observation": [
+          1,
+          8
+        ],
+        "paired": [
+          0,
+          2
+        ]
+      },
+      "correct_actions": [],
+      "training": {
+        "seed": 97,
+        "parent": "2636aea760291567db56b37a89a2bcee7e8807d7684feaefae6ddc77c783e8b5",
+        "targets": 604,
+        "steps": 120,
+        "best_epoch": 12,
+        "time": 7.981502417009324,
+        "rss": 774078464
+      },
+      "sha256": "d71af38f8415032164209ce5c2a9edfb6bdfb6529c24d103bee773cd48bcd3ea"
+    }
+  },
+  "comparisons": {
+    "BC61": {
+      "tie": 12,
+      "C": 1
+    },
+    "CS61": {
+      "tie": 13
+    },
+    "BC97": {
+      "tie": 12,
+      "C": 1
+    },
+    "CS97": {
+      "tie": 13
+    }
+  },
+  "input_hashes": {
+    "actions.json": "cbedac6378f711a7b33cc76398e8aeea44bd338a0004e0ba0fc4824bc2384328",
+    "data.json": "6b3e7c9c7f6e8c5c0a0e4fc440926fc8eeb7f0072ce58c7cafa610ad3628f369",
+    "parity.json": "5657c7e23f46746fd742d98733a181b83e645fce7591919e240b9220690bb97f",
+    "model.bin": "8f6163df91f825424554b45dccb155945edab82d6e5c1194be4998159c45204a",
+    "functions.bin": "94c14e0d6d90ff78089b612b2ddaed64bec52df44e334eab6ae36f888bb82ab7",
+    "tokenizer.json": "cc9257fc61fb9125807e9f7e754e3992d23e98d6d9a277a92d99ce1d2da86dd1",
+    "decoded.json": "c2c1c651976fb76b52eccbd810d9087d4f145f87ea80b790cbab626ea1c4777b"
+  },
+  "native_checks": 289
+}

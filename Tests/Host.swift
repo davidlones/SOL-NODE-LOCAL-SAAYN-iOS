@@ -206,6 +206,13 @@ func check(_ ok: Bool, _ label: String) throws {
     try check(pair.decodedCall == "/readme(section=imports) /readme(section=history)"
               && pair.citations?.contains("Saving") == true && pair.citations?.contains("Importing") == true
               && pair.text.contains(" / "), "two learned section calls")
+    guard case .generate(let previous, _) = try await e.plan(
+      Call("How can I import notes and save chats?"), history: [], pinned: nil,
+      draft: false, automatic: true, legacyEvidence: true)
+    else { fatalError("Expected legacy paired prompt") }
+    try check(previous.decodedCall == pair.decodedCall && previous.text != pair.text
+      && previous.text.contains(" / ") && previous.citations?.contains("lines") == true,
+      "6.1 and 6.2 share routing weights but use distinct excerpts")
     let (both, reason) = try await e.generate(pair, tuned: true) { _ in }
     print("Double", both, reason)
     try check(both.contains("Library") && both.contains("Import") && both.contains("Save conversation") && !both.contains("Import conversation") && reason == "End of text", "two topics")

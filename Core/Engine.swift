@@ -17,6 +17,8 @@ struct Turn: Codable, Identifiable {
   var draft: Bool
   var request: String? = nil
   var action: String? = nil
+  var observations: [Observation]? = nil
+  var modeID: String? = nil
 }
 struct Tokenizer: Decodable {
   let vocab: [String: Int32]
@@ -78,7 +80,7 @@ struct Input {
   let text: String
   let ids: [Int32]
   let shortened: Bool
-  var action: String = "chat"
+  var action: String = "chat", protectEvidence: Bool = false
   var decodedCall: String?
   var citations: String?
 }
@@ -104,7 +106,7 @@ actor Engine {
   deinit { sol_close(pointer) }
 
   func prepare(
-    _ query: String, history: [Turn], note: String?, draft: Bool, action: String = "chat"
+    _ query: String, history: [Turn], note: String?, draft: Bool, action: String = "chat", protectEvidence: Bool = false
   ) throws -> Input {
     let q = clean(query)
     guard !q.isEmpty, q.count <= 2048 else {
@@ -125,7 +127,7 @@ actor Engine {
     func serialize(_ t: Turn) -> String {
       "User: " + clean(t.question) + " Assistant: " + clean(t.answer) + " "
     }
-    let reserve = try turns.last.map { min(room / 2, try tok.encode(serialize($0)).count) } ?? 0
+    let reserve = protectEvidence ? 0 : try turns.last.map { min(room / 2, try tok.encode(serialize($0)).count) } ?? 0
     var prefix = function
     if let note {
       var words = clean(note).split(separator: " ")

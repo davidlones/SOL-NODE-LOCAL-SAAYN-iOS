@@ -1,0 +1,62 @@
+[
+  {
+    "id": "R01",
+    "q": "Where do I load a text document and keep this conversation?",
+    "gold": "/readme(section=imports) /readme(section=history)",
+    "historical": "/readme(section=imports) /readme(section=history)"
+  },
+  {
+    "id": "R02",
+    "q": "Walk me through chat history and then file imports.",
+    "gold": "/readme(section=history) /readme(section=imports)",
+    "historical": "/readme(section=history)"
+  },
+  {
+    "id": "R03",
+    "q": "Show me search modes plus the battery display.",
+    "gold": "/readme(section=search) /readme(section=node)",
+    "historical": "/readme(section=node)"
+  },
+  {
+    "id": "R04",
+    "q": "Describe the library search and how to run diagnostics.",
+    "gold": "/readme(section=search) /readme(section=node)",
+    "historical": "/readme(section=search) /readme(section=node)"
+  },
+  {
+    "id": "R05",
+    "q": "Explain your model options and chat snapshots.",
+    "gold": "/readme(section=models) /readme(section=history)",
+    "historical": "/readme(section=models) /readme(section=history)"
+  },
+  {
+    "id": "R06",
+    "q": "Explain the manual commands and changing models.",
+    "gold": "/readme(section=calls) /readme(section=models)",
+    "historical": "/readme(section=calls) /readme(section=models)"
+  },
+  {
+    "id": "R07",
+    "q": "Explain file imports and offline privacy.",
+    "gold": "/readme(section=imports)",
+    "historical": "/readme(section=imports) /readme(section=node)"
+  },
+  {
+    "id": "R08",
+    "q": "How can I look at the battery level?",
+    "gold": "/readme(section=node)",
+    "historical": "/readme(section=node)"
+  },
+  {
+    "id": "R09",
+    "q": "Where can I find a previous chat?",
+    "gold": "/readme(section=history)",
+    "historical": "/readme(section=history)"
+  },
+  {
+    "id": "R10",
+    "q": "Could you describe your search options?",
+    "gold": "/readme(section=search)",
+    "historical": "/readme(section=overview)"
+  }
+]

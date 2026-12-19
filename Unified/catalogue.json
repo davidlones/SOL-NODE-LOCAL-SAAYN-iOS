@@ -1,0 +1,1870 @@
+{
+  "version": 1,
+  "reference": "Android 0.6.11 build 25 / Sandbox 0.2.0 release inventory. Wire schema unverified.",
+  "platform": "iOS 17+ foreground, unsigned arm64 build. Device use requires independent signing. No background service or privileged entitlements.",
+  "entries": [
+    {
+      "id": "android.capabilities",
+      "kind": "catalogue",
+      "story": "Expose local registry and authorized peer discovery. Filter by caller and target.",
+      "providers": {
+        "local": "Local read via /android android.capabilities",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Host fixture or command parsing",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "assistant.last_run",
+      "kind": "catalogue",
+      "story": "Show last run with redacted input, source, stop condition and error.",
+      "providers": {
+        "local": "Local read via /android assistant.last_run",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Swift compile",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "android.permissions",
+      "kind": "catalogue",
+      "story": "Show relevant permission states. Discovery never prompts.",
+      "providers": {
+        "local": "Local read via /android android.permissions",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Swift compile",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "device.status",
+      "kind": "catalogue",
+      "story": "Read fresh local telemetry, one timestamp per source.",
+      "providers": {
+        "local": "Local read via /android device.status",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Host fixture or command parsing",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "device.battery",
+      "kind": "catalogue",
+      "story": "Read battery fraction and charging state. Unknown stays unknown.",
+      "providers": {
+        "local": "Local read via /android device.battery",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Host fixture or command parsing",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "device.storage",
+      "kind": "catalogue",
+      "story": "Report capacity and available space for the app volume.",
+      "providers": {
+        "local": "Local read via /android device.storage",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Host fixture or command parsing",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "device.network",
+      "kind": "catalogue",
+      "story": "Report path and interface. Verify service reachability separately.",
+      "providers": {
+        "local": "Local read via /android device.network",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Host fixture or command parsing",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "device.features",
+      "kind": "catalogue",
+      "story": "Enumerate actual supported features and current availability.",
+      "providers": {
+        "local": "Local read via /android device.features",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Swift compile",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "device.display",
+      "kind": "catalogue",
+      "story": "Return screen metrics and supported display roles.",
+      "providers": {
+        "local": "Local read via /android device.display",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Swift compile",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "sensors.list",
+      "kind": "catalogue",
+      "story": "Discover Core Motion capabilities or query named peer sensors.",
+      "providers": {
+        "local": "Local read via /android sensors.list",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Swift compile",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "sensors.sample",
+      "kind": "catalogue",
+      "story": "Bound sample count and duration. Preserve units, axes and sensor identity.",
+      "providers": {
+        "local": "Node → Services · foreground controls",
+        "peer": "Unavailable"
+      },
+      "permission": "Explicit user action",
+      "effects": "One accelerometer read",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Other sensors and typed broker",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "sensors.trigger",
+      "kind": "catalogue",
+      "story": "Use supported events or foreground sampling. Expose suspended state.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "location.providers",
+      "kind": "catalogue",
+      "story": "Report supported Core Location modes and authorization.",
+      "providers": {
+        "local": "Local read via /android location.providers",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Swift compile",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "phone.locate",
+      "kind": "catalogue",
+      "story": "Request a bounded user-initiated fix with age and accuracy.",
+      "providers": {
+        "local": "Node → Services · foreground controls",
+        "peer": "Unavailable"
+      },
+      "permission": "When in use",
+      "effects": "Single fix on screen",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Physical accuracy and permission flows",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "phone.location.status",
+      "kind": "catalogue",
+      "story": "Expose request ID and state without leaking coordinates.",
+      "providers": {
+        "local": "Node → Services · foreground controls",
+        "peer": "Unavailable"
+      },
+      "permission": "When in use",
+      "effects": "Single fix on screen",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Physical accuracy and permission flows",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "phone.audio.set_volume",
+      "kind": "catalogue",
+      "story": "Provide user-operated system volume UI or adjust app playback only.",
+      "providers": {
+        "local": "Node → Services · foreground controls",
+        "peer": "Unavailable"
+      },
+      "permission": "Explicit user action",
+      "effects": "App audio, output volume or sensor access as selected",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "On-device checks. App alerts and speech only, no global mute or ringer control",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "phone.audio.set_ringer",
+      "kind": "catalogue",
+      "story": "Control an app alert preference, with system ringer changes explicitly unsupported.",
+      "providers": {
+        "local": "Node → Services · foreground controls",
+        "peer": "Unavailable"
+      },
+      "permission": "Explicit user action",
+      "effects": "App audio, output volume or sensor access as selected",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "On-device checks. App alerts and speech only, no global mute or ringer control",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "phone.ring",
+      "kind": "catalogue",
+      "story": "Play a user-requested bounded local alert or address an enrolled peer.",
+      "providers": {
+        "local": "Node → Services · foreground controls",
+        "peer": "Unavailable"
+      },
+      "permission": "Explicit user action",
+      "effects": "App audio, output volume or sensor access as selected",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "On-device checks. App alerts and speech only, no global mute or ringer control",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "phone.silence",
+      "kind": "catalogue",
+      "story": "Stop SOL-owned playback or a peer alert. Never imply global mute.",
+      "providers": {
+        "local": "Node → Services · foreground controls",
+        "peer": "Unavailable"
+      },
+      "permission": "Explicit user action",
+      "effects": "App audio, output volume or sensor access as selected",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "On-device checks. App alerts and speech only, no global mute or ringer control",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "phone.speech.status",
+      "kind": "catalogue",
+      "story": "Report speech synthesizer and voice availability.",
+      "providers": {
+        "local": "Local read via /android phone.speech.status",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Swift compile",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "phone.audio.status",
+      "kind": "catalogue",
+      "story": "Report app audio session and observable output state.",
+      "providers": {
+        "local": "Local read via /android phone.audio.status",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Swift compile",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "phone.audio.near_max",
+      "kind": "catalogue",
+      "story": "Return observed output level against a documented threshold.",
+      "providers": {
+        "local": "Local read via /android phone.audio.near_max",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Swift compile",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "phone.speak",
+      "kind": "catalogue",
+      "story": "Speak reviewed text locally with stop and accessibility controls.",
+      "providers": {
+        "local": "Node → Services · foreground controls",
+        "peer": "Unavailable"
+      },
+      "permission": "Explicit user action",
+      "effects": "App audio, output volume or sensor access as selected",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "On-device checks. App alerts and speech only, no global mute or ringer control",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "storage.roots",
+      "kind": "catalogue",
+      "story": "List sandbox and explicitly granted document locations.",
+      "providers": {
+        "local": "Node → Files and clipboard · select one temporary folder",
+        "peer": "Unavailable"
+      },
+      "permission": "User gesture and system picker",
+      "effects": "Read in scratchpad",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Physical UX and revocation checks. UI only.",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "storage.list",
+      "kind": "catalogue",
+      "story": "Bound directory listings and honor revoked access.",
+      "providers": {
+        "local": "Node → Files and clipboard · first 200 children, visible text files only",
+        "peer": "Unavailable"
+      },
+      "permission": "User gesture and system picker",
+      "effects": "Read in scratchpad",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Physical UX and revocation checks. UI only.",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "storage.stat",
+      "kind": "catalogue",
+      "story": "Return metadata within the selected scope.",
+      "providers": {
+        "local": "Node → Files and clipboard · file size and last modified date",
+        "peer": "Unavailable"
+      },
+      "permission": "User gesture and system picker",
+      "effects": "Read in scratchpad",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Physical UX and revocation checks. UI only.",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "storage.read",
+      "kind": "catalogue",
+      "story": "Read limited user-selected text ranges with provenance.",
+      "providers": {
+        "local": "Node → Files and clipboard · first 32 KiB, UTF-8",
+        "peer": "Unavailable"
+      },
+      "permission": "User gesture and system picker",
+      "effects": "Read in scratchpad",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Physical UX and revocation checks. UI only.",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "network.request",
+      "kind": "catalogue",
+      "story": "Use approved service profiles and bounded responses. Keep generic requests out of model tools.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "clipboard.get",
+      "kind": "catalogue",
+      "story": "Use an explicit user paste action.",
+      "providers": {
+        "local": "Node → Files and clipboard · user paste button",
+        "peer": "Unavailable"
+      },
+      "permission": "User gesture and system picker",
+      "effects": "Explicit paste or change clipboard",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Physical UX and revocation checks. UI only.",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "clipboard.set",
+      "kind": "catalogue",
+      "story": "Copy on a visible user action.",
+      "providers": {
+        "local": "Node → Files and clipboard · two-minute local-only copy",
+        "peer": "Unavailable"
+      },
+      "permission": "User gesture and system picker",
+      "effects": "Explicit paste or change clipboard",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Physical UX and revocation checks. UI only.",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "apps.info",
+      "kind": "catalogue",
+      "story": "Report SOL and known supported integrations only.",
+      "providers": {
+        "local": "Local read via /android apps.info",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Swift compile",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "apps.launch",
+      "kind": "catalogue",
+      "story": "Open approved destinations through user-selected system actions.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "display.popup",
+      "kind": "catalogue",
+      "story": "Present foreground display content with sender identity.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "display.notify",
+      "kind": "catalogue",
+      "story": "Schedule local notifications or receive authorized pushes.",
+      "providers": {
+        "local": "Unified Clock · one-time alert and log",
+        "peer": "Unavailable"
+      },
+      "permission": "Notification consent",
+      "effects": "Schedule, cancel or export locally",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Recurring schedules, missed events, system delivery and cross-device deduplication",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "angel.status",
+      "kind": "catalogue",
+      "story": "Show live viewer, camera provider and recorder availability separately.",
+      "providers": {
+        "local": "Local foreground photo/video picker and history",
+        "peer": "Unavailable"
+      },
+      "permission": "Camera and video microphone",
+      "effects": "App-protected media",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "No remote status or daemon. Physical permission and playback tests",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "angel.motion.on",
+      "kind": "catalogue",
+      "story": "Request motion detection on the selected camera provider.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "angel.motion.off",
+      "kind": "catalogue",
+      "story": "Stop motion detection on that same provider.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "angel.torch.on",
+      "kind": "catalogue",
+      "story": "Enable selected provider torch only after checking capability.",
+      "providers": {
+        "local": "Node → Services · foreground controls",
+        "peer": "Unavailable"
+      },
+      "permission": "Explicit user action",
+      "effects": "Camera light",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Verify state on hardware",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "angel.torch.off",
+      "kind": "catalogue",
+      "story": "Disable the selected provider torch and verify its state.",
+      "providers": {
+        "local": "Node → Services · foreground controls",
+        "peer": "Unavailable"
+      },
+      "permission": "Explicit user action",
+      "effects": "Camera light",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Verify state on hardware",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "sol.chat",
+      "kind": "catalogue",
+      "story": "Start reviewed SOL-37 job and return a correlation ID.",
+      "providers": {
+        "local": "Reviewed SOL-37 client, streaming, cancellation and transcript",
+        "peer": "Unavailable"
+      },
+      "permission": "Exact preview and send",
+      "effects": "HTTPS health and optional chat POST",
+      "source": "Appendix A",
+      "evidence": "Host fixture",
+      "remaining": "Health failed HTTP 502. Verify health JSON, retention and server stream",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "sol.chat.result",
+      "kind": "catalogue",
+      "story": "Read matching job state, result and source.",
+      "providers": {
+        "local": "Reviewed SOL-37 client, streaming, cancellation and transcript",
+        "peer": "Unavailable"
+      },
+      "permission": "Exact preview and send",
+      "effects": "HTTPS health and optional chat POST",
+      "source": "Appendix A",
+      "evidence": "Host fixture",
+      "remaining": "Health failed HTTP 502. Verify health JSON, retention and server stream",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "sol.chat.cancel",
+      "kind": "catalogue",
+      "story": "Cancel owned job and distinguish local disconnect from confirmed cancellation.",
+      "providers": {
+        "local": "Reviewed SOL-37 client, streaming, cancellation and transcript",
+        "peer": "Unavailable"
+      },
+      "permission": "Exact preview and send",
+      "effects": "HTTPS health and optional chat POST",
+      "source": "Appendix A",
+      "evidence": "Host fixture",
+      "remaining": "Health failed HTTP 502. Verify health JSON, retention and server stream",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "inference.status",
+      "kind": "catalogue",
+      "story": "Show local model, progress, active request and resources.",
+      "providers": {
+        "local": "Local read via /android inference.status",
+        "peer": "Unavailable"
+      },
+      "permission": "Local caller policy",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "Host fixture or command parsing",
+      "remaining": "Verify physical readings and Android schema",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "inference.cancel",
+      "kind": "catalogue",
+      "story": "Cancel the selected inference task and clear partial state safely.",
+      "providers": {
+        "local": "Stop current Chat generation",
+        "peer": "Unavailable"
+      },
+      "permission": "None",
+      "effects": "Cancel request",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "Physical latency",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "ssh.status",
+      "kind": "catalogue",
+      "story": "Query an enrolled peer service through the existing controller.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "ssh.start",
+      "kind": "catalogue",
+      "story": "Request peer service start with explicit target confirmation.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": true
+      }
+    },
+    {
+      "id": "ssh.stop",
+      "kind": "catalogue",
+      "story": "Request peer service stop and warn about losing access.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": true
+      }
+    },
+    {
+      "id": "recorder.status",
+      "kind": "catalogue",
+      "story": "Report recorder state and provider timestamp.",
+      "providers": {
+        "local": "Local foreground photo/video picker and history",
+        "peer": "Unavailable"
+      },
+      "permission": "Camera and video microphone",
+      "effects": "App-protected media",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "No remote status or daemon. Physical permission and playback tests",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "recorder.start",
+      "kind": "catalogue",
+      "story": "Request recording with explicit target, consent and visible status.",
+      "providers": {
+        "local": "Local foreground photo/video picker and history",
+        "peer": "Unavailable"
+      },
+      "permission": "Camera and video microphone",
+      "effects": "App-protected media",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "No remote status or daemon. Physical permission and playback tests",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "recorder.stop",
+      "kind": "catalogue",
+      "story": "Stop the named recording and verify outcome.",
+      "providers": {
+        "local": "Local foreground photo/video picker and history",
+        "peer": "Unavailable"
+      },
+      "permission": "Camera and video microphone",
+      "effects": "App-protected media",
+      "source": "Appendix A",
+      "evidence": "Compiled only",
+      "remaining": "No remote status or daemon. Physical permission and playback tests",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "app.update",
+      "kind": "catalogue",
+      "story": "Check approved update metadata for the selected platform.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "app.update.status",
+      "kind": "catalogue",
+      "story": "Report installed and available versions and verification state.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "app.update.install",
+      "kind": "catalogue",
+      "story": "Open supported iOS distribution flow or existing signed peer workflow.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": true
+      }
+    },
+    {
+      "id": "controller.status",
+      "kind": "catalogue",
+      "story": "Report enrollment, last authenticated contact, scope and connection state.",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Appendix A",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "chat.local",
+      "kind": "workflow",
+      "story": "SAAYN, Original, Draft, AUTO and separate local device responses",
+      "providers": {
+        "local": "Conversation / Store",
+        "peer": "Unavailable"
+      },
+      "permission": "None",
+      "effects": "Active transcript",
+      "source": "Handoff workflow",
+      "evidence": "Host fixture + model",
+      "remaining": "Generalization and physical UX",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "chat.sessions",
+      "kind": "workflow",
+      "story": "Persist active transcript, resume a copy of a saved conversation",
+      "providers": {
+        "local": "Protected active session and saved copies",
+        "peer": "Unavailable"
+      },
+      "permission": "None",
+      "effects": "Protected writes",
+      "source": "Handoff workflow",
+      "evidence": "Host fixture",
+      "remaining": "Upgrade UI tests",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "chat.cloud",
+      "kind": "workflow",
+      "story": "Edit JSON-bound message, profile, prior exchange, observations and persistence",
+      "providers": {
+        "local": "Reviewed SOL-37 client, streaming, cancellation and transcript",
+        "peer": "Unavailable"
+      },
+      "permission": "Exact preview and send",
+      "effects": "HTTPS health and optional chat POST",
+      "source": "Handoff workflow",
+      "evidence": "Host fixture",
+      "remaining": "Health failed HTTP 502. Verify health JSON, retention and server stream",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "library",
+      "kind": "workflow",
+      "story": "Hybrid and semantic retrieval, import, manual pinning and guide evidence",
+      "providers": {
+        "local": "Library · selected notes and citations",
+        "peer": "Unavailable"
+      },
+      "permission": "Files picker",
+      "effects": "Local copies",
+      "source": "Handoff workflow",
+      "evidence": "Host fixture + model",
+      "remaining": "No generic byte-range interface",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "functiongemma.local",
+      "kind": "workflow",
+      "story": "Run licensed FunctionGemma 270M IT Q4_K_M on device",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Model, runtime, template, provenance and license unavailable",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "functiongemma.connected",
+      "kind": "workflow",
+      "story": "Connect FunctionGemma to approved SOL tools",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Model, runtime, template, provenance and license unavailable",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "protocol.memory",
+      "kind": "workflow",
+      "story": "Choose a follow-up using a reference from an observation",
+      "providers": {
+        "local": "Host controller fixture only",
+        "peer": "Unavailable"
+      },
+      "permission": "None",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "Host fixture",
+      "remaining": "Dynamic learned loop",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "python.editor",
+      "kind": "workflow",
+      "story": "Edit and reopen cells with version history",
+      "providers": {
+        "local": "Sandbox · 30 revisions",
+        "peer": "Unavailable"
+      },
+      "permission": "None",
+      "effects": "Protected writes",
+      "source": "Handoff workflow",
+      "evidence": "Compiled only",
+      "remaining": "No interpreter",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "python.runtime",
+      "kind": "workflow",
+      "story": "Run Python with bounded output, time and cancellation",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "No verified isolated execution or signed interpreter",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "python.sdk",
+      "kind": "workflow",
+      "story": "Discovery, script-scoped reads, job submit, result and cancellation",
+      "providers": {
+        "local": "Manual script-policy read tester",
+        "peer": "Unavailable"
+      },
+      "permission": "None",
+      "effects": "Read and save result",
+      "source": "Handoff workflow",
+      "evidence": "Swift compile",
+      "remaining": "No Python bridge or asynchronous jobs",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "node.identity",
+      "kind": "workflow",
+      "story": "Set a local display label",
+      "providers": {
+        "local": "Node label",
+        "peer": "Unavailable"
+      },
+      "permission": "None",
+      "effects": "Preferences",
+      "source": "Handoff workflow",
+      "evidence": "Compiled only",
+      "remaining": "No enrollment identity",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "node.enrollment",
+      "kind": "workflow",
+      "story": "Register, revoke and restore a trusted peer, private route and scopes",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "node.presence",
+      "kind": "workflow",
+      "story": "Select a peer and inspect presence, errors and last contact",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "node.recovery",
+      "kind": "workflow",
+      "story": "Inspect services, signed version and restore controller connections",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "fleet.frames",
+      "kind": "workflow",
+      "story": "View images and silent RGB565 frame sequences",
+      "providers": {
+        "local": "Local 160 × 80 big/little-endian preview",
+        "peer": "Unavailable"
+      },
+      "permission": "File selection",
+      "effects": "Read selected frames",
+      "source": "Handoff workflow",
+      "evidence": "Host fixture",
+      "remaining": "No connected fleet",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": true,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "fleet.inbox",
+      "kind": "workflow",
+      "story": "Sender identity, receipt history, single-use responses and action links",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "clock.medication",
+      "kind": "workflow",
+      "story": "Schedule medication alerts",
+      "providers": {
+        "local": "Unified Clock · one-time alert and log",
+        "peer": "Unavailable"
+      },
+      "permission": "Notification consent",
+      "effects": "Schedule, cancel or export locally",
+      "source": "Handoff workflow",
+      "evidence": "Compiled only",
+      "remaining": "Recurring schedules, missed events, system delivery and cross-device deduplication",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "clock.westminster",
+      "kind": "workflow",
+      "story": "Play scheduled Westminster chimes",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "clock.custom",
+      "kind": "workflow",
+      "story": "Custom notification and privacy preference",
+      "providers": {
+        "local": "Unified Clock · one-time alert and log",
+        "peer": "Unavailable"
+      },
+      "permission": "Notification consent",
+      "effects": "Schedule, cancel or export locally",
+      "source": "Handoff workflow",
+      "evidence": "Compiled only",
+      "remaining": "Recurring schedules, missed events, system delivery and cross-device deduplication",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "clock.scheduled",
+      "kind": "workflow",
+      "story": "Schedule, cancel and acknowledge notifications",
+      "providers": {
+        "local": "Unified Clock · one-time alert and log",
+        "peer": "Unavailable"
+      },
+      "permission": "Notification consent",
+      "effects": "Schedule, cancel or export locally",
+      "source": "Handoff workflow",
+      "evidence": "Compiled only",
+      "remaining": "Recurring schedules, missed events, system delivery and cross-device deduplication",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "clock.esp",
+      "kind": "workflow",
+      "story": "Control registered peripherals",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "clock.log",
+      "kind": "workflow",
+      "story": "Review and export notification log",
+      "providers": {
+        "local": "Unified Clock · one-time alert and log",
+        "peer": "Unavailable"
+      },
+      "permission": "Notification consent",
+      "effects": "Schedule, cancel or export locally",
+      "source": "Handoff workflow",
+      "evidence": "Compiled only",
+      "remaining": "Recurring schedules, missed events, system delivery and cross-device deduplication",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "angel.viewer",
+      "kind": "workflow",
+      "story": "Show authorized private and LAN camera frames, dashboard, freshness and history",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "angel.source",
+      "kind": "workflow",
+      "story": "Use local camera and view stored media",
+      "providers": {
+        "local": "Local foreground photo/video picker and history",
+        "peer": "Unavailable"
+      },
+      "permission": "Camera and video microphone",
+      "effects": "App-protected media",
+      "source": "Handoff workflow",
+      "evidence": "Compiled only",
+      "remaining": "No remote status or daemon. Physical permission and playback tests",
+      "flags": {
+        "implemented": true,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": false,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "angel.controller",
+      "kind": "workflow",
+      "story": "Control an enrolled remote recorder",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "virtual.genesis",
+      "kind": "workflow",
+      "story": "Communicate with a registered virtual provider",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    },
+    {
+      "id": "cloud.delegate",
+      "kind": "workflow",
+      "story": "Consent to delegated reasoning with locally validated proposals",
+      "providers": {
+        "local": "None",
+        "peer": "Unavailable"
+      },
+      "permission": "No grant",
+      "effects": "None",
+      "source": "Handoff workflow",
+      "evidence": "None",
+      "remaining": "Need authenticated provider and sanitized contract",
+      "flags": {
+        "implemented": false,
+        "fixture_tested": false,
+        "simulator_tested": false,
+        "device_tested": false,
+        "peer_verified": false,
+        "blocked": true,
+        "unsupported": false
+      }
+    }
+  ]
+}

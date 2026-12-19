@@ -31,7 +31,7 @@ struct LibraryView: View {
             if s.hits.isEmpty {
               if s.imported.isEmpty {
                 Text(
-                  "Desktop Sol is included. Import Markdown or plain text to add local notes."
+                  "Search the bundled example notes. Import Markdown or plain text to add local notes."
                 ).font(.callout).foregroundStyle(.secondary)
               }
               if s.status == "No matches" {
@@ -130,18 +130,14 @@ struct Node: View {
           TextField("Node label", text: $nodeLabel)
           LabeledContent(
             "Device", value: UIDevice.current.model + " · iOS " + UIDevice.current.systemVersion)
-          LabeledContent("Connection", value: s.network)
-          TimelineView(.periodic(from: .now, by: 10)) { _ in
-            let charge = UIDevice.current.batteryLevel
-            LabeledContent("Battery", value: charge < 0 ? "Unavailable" : "\(Int(charge*100))%")
-            let free =
-              try? FileManager.default.attributesOfFileSystem(forPath: NSHomeDirectory())[
-                .systemFreeSize] as? NSNumber
-            LabeledContent(
-              "Storage free",
-              value: ByteCountFormatter.string(
-                fromByteCount: free?.int64Value ?? 0, countStyle: .file))
-          }
+          DevicePanel()
+          Button("Sandbox") { s.tab = 3 }
+          NavigationLink("Services and sensors") { ServicePanel(device: s.services) }
+          NavigationLink("Camera and display") { LocalMedia() }
+          NavigationLink("Files and clipboard") { DocumentsPanel() }
+          NavigationLink("Unified Clock") { ClockPanel() }
+          NavigationLink("Review SOL-37 request") { CloudPanel() }
+          Text("Local only · no enrolled peers. FunctionGemma unavailable.")
           LabeledContent(
             "Physical RAM",
             value: ByteCountFormatter.string(
@@ -162,10 +158,10 @@ struct Node: View {
           LabeledContent("Model", value: "SAAYN GPT-2")
           LabeledContent("Context", value: "336 input + 176 output")
           Text(
-            "Sol v6.1 combines dialogue-v61 with functions-v61 for local function selection. Original and Draft use the unmodified spreadsheet weights. All inference and search run on this device."
+            "Sol uses the tuned spreadsheet model for conversation and local function selection. Original and Draft use the unmodified spreadsheet weights. Auto search can answer guide and device questions through local rules."
           ).font(.callout)
           Text(
-            "No cloud chat, remote actions or automatic uploads. Saved chats and imported notes live in app storage."
+            "Cloud chat requires review. No automatic uploads. Saved chats and imported notes live in app storage."
           ).font(.footnote).foregroundStyle(.secondary)
         }
       }.navigationTitle("Node")
